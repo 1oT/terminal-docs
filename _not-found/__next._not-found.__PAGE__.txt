@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1za2-c-8wsgym.js"
+3:"/_next/static/chunks/1o_zpznsbgtrk.js"
+4:"/_next/static/chunks/039b2uykstso8.js"
+5:"/_next/static/chunks/3we6lad2gxc47.js"
+6:I[67028,["$2","$3","$4","$5"],"Provider"]
+7:I[39756,["$2","$3","$4","$5"],"default"]
+8:I[37457,["$2","$3","$4","$5"],"default"]
+9:I[22016,["$2","$3","$4","$5"],""]
+10:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$2","$3","$4","$5"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2","$3","$4","$5"],"$16"]
+18:I[27201,["$2","$3","$4","$5"],"IconMark"]
+:HL["/_next/static/chunks/3--x2nlgzhevf.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto max-w-xl p-8","children":[["$","h1",null,{"className":"text-2xl font-semibold","children":"Guide not found"}],["$","p",null,{"className":"my-4","children":"This guide may have moved or may not be published yet."}],["$","$L9",null,{"className":"underline","href":"/","children":"Browse the documentation"}]]}],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$b"}}]]
+c:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3--x2nlgzhevf.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1za2-c-8wsgym.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1o_zpznsbgtrk.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/039b2uykstso8.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3we6lad2gxc47.js","async":true}]],["$","html",null,{"lang":"en","className":"OU16Qa_className","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-dvh","children":["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","main",null,{"className":"mx-auto max-w-xl p-8","children":[["$","h1",null,{"className":"text-2xl font-semibold","children":"Guide not found"}],["$","p",null,{"className":"my-4","children":"This guide may have moved or may not be published yet."}],["$","$L9",null,{"className":"underline","href":"/","children":"Browse the documentation"}]]}],[]]}]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"1oT Terminal Docs"}],["$","link","1",{"rel":"icon","href":"/icon.svg?icon.1nf3dvyllhs0n.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","2",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$b"}},"a":"$@1a","u":"$@1b","b":"N3Za9OrWztITLsrmg04pp"}
+12:null
+b:300
+1b:true
+b:C
+1a:0
+d:"$undefined"
+a:"$undefined"
+19:"$undefined"
+13:"$undefined"

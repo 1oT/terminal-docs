@@ -1,0 +1,103 @@
+# Docs
+
+- Getting started
+  - [Getting started](/get-started): Learn how 1oT Terminal works, set up your first SIMs and get your devices connected.
+  - [Start guide](/get-started/start-guide): Go from your first sign-in to SIMs that are online, under control and paid for the way you expect.
+  - [How 1oT Terminal works](/get-started/how-1ot-terminal-works): The few ideas behind 1oT Terminal, from SIM types and eSIM profiles to SIM statuses, data packages and your monthly invoice.
+  - [Set up your first SIMs](/get-started/set-up-your-first-sims): Take a new 1oT SIM from its box to its first data session, and watch it connect in Terminal.
+  - [Device settings for 1oT SIMs](/get-started/device-settings-for-1ot-sims): The APN, roaming and other device settings a 1oT SIM needs to connect.
+  - [Contact support](/get-started/contact-support): Reach 1oT support from Terminal, and send the details that let support fix your problem fast.
+- SIMs
+  - [SIMs](/sims): Find your SIMs, check what they use, and change their status, limits and settings.
+  - [Find and filter SIMs](/sims/find-and-filter-sims): Find one SIM by its number or name, narrow the SIMs list with filters, and save the filters you use often as a view.
+  - [Check a SIM’s usage and sessions](/sims/check-a-sims-usage-and-sessions): See how much data and SMS one SIM used, each data session it made, and when its status changed.
+  - [See which device a SIM is in and where it is](/sims/see-which-device-a-sim-is-in-and-where-it-is): Check the IMEI and cellular module of the device a SIM is in, and see the SIM’s approximate location on a map.
+  - [Change a SIM’s status](/sims/change-a-sims-status): Put a SIM or many SIMs to Live, Offline, Live-ready or Test, and decide whether they can connect and what they cost.
+  - [Choose what happens on your automatic billing date](/sims/choose-what-happens-on-your-automatic-billing-date): Decide whether new SIMs go Live or Offline on their automatic billing date, so you pay only for SIMs you’re ready to use.
+  - [Set data and SMS limits](/sims/set-data-and-sms-limits): Cap how much data or how many SMS a SIM can use each month, so a faulty device can’t run up costs.
+  - [Label SIMs](/sims/label-sims): Add labels to SIMs, such as a customer or site, so you can find them, change them in bulk and run workflows on them.
+  - [Group SIMs](/sims/group-sims): Put SIMs into groups, for example one per product, so you can find them, change them together and run workflows on them.
+  - [Add custom fields to SIMs](/sims/add-custom-fields-to-sims): Add your own fields to SIMs, such as a device serial number or install date, and see them as columns in the SIMs list.
+  - [Change many SIMs at once](/sims/change-many-sims-at-once): Select SIMs in the list or upload a spreadsheet to change the status, limits, labels and other settings of many SIMs in one go.
+  - [Reset a SIM](/sims/reset-a-sim): Make the telecom refresh a SIM’s network connection when a device has trouble connecting.
+  - [Send an SMS to a SIM](/sims/send-an-sms-to-a-sim): Send a text message to one device or many from Terminal, for example a configuration command, and save it as a template.
+  - [Find an SMS sent to a SIM](/sims/find-an-sms-sent-to-a-sim): Find an SMS that was sent to or from a SIM, check whether it was delivered, and read its content.
+  - [Close a SIM](/sims/close-a-sim): Stop a SIM for good so it no longer costs a monthly fee from next month on.
+  - [SIM statuses](/sims/sim-statuses): Every SIM status in 1oT Terminal, whether the SIM can connect in it, whether it costs a monthly fee, and which status it can move to.
+  - [SIM details page](/sims/sim-details-page): What each tab and field on a SIM’s details page shows, from its last connection to its eSIM profiles and limits.
+- eSIM
+  - [eSIM](/esim): Learn which eSIM you have and what your devices need, then download, enable and delete eSIM profiles.
+  - [eSIM types: M2M, Consumer and IoT](/esim/esim-types-m2m-consumer-and-iot): The three kinds of eSIM 1oT offers, how each one gets new eSIM profiles, and which suits your devices.
+  - [Device requirements for SGP.02 eSIMs](/esim/device-requirements-for-sgp02-esims): What a device, its cellular module and the SIM need before you can download, enable or delete eSIM profiles on an SGP.02 eSIM.
+  - [Device requirements for SGP.32 eSIMs](/esim/device-requirements-for-sgp32-esims): What a device, its cellular module and the SIM need before an SGP.32 eSIM can pick up changes from Terminal.
+  - [Test that your device supports eSIM transactions](/esim/test-that-your-device-supports-esim-transactions): Run the eSIM Compatibility Test to check that your device can download, enable and delete eSIM profiles before you rely on it.
+  - [Download an eSIM profile](/esim/download-an-esim-profile): Add a new eSIM profile to your eSIMs without switching to it yet, so it’s ready when you need it.
+  - [Enable an eSIM profile](/esim/enable-an-esim-profile): Switch your eSIMs to another eSIM profile, so devices connect through a different telecom.
+  - [Delete an eSIM profile](/esim/delete-an-esim-profile): Remove an eSIM profile you no longer use from an eSIM. Deleting a profile costs nothing.
+  - [Set the polling interval on SGP.32 eSIMs](/esim/set-the-polling-interval-on-sgp32-esims): Choose how often your SGP.32 eSIMs check for changes, so you balance how fast changes arrive against data use.
+  - [Download an SGP.22 eSIM profile with an activation code](/esim/download-an-sgp22-esim-profile-with-an-activation-code): Find a consumer eSIM profile’s activation code in Terminal and use it to download the profile onto a device.
+  - [eSIM transaction statuses and errors](/esim/esim-transaction-statuses-and-errors): What each eSIM transaction status and message in Terminal means, and the API errors an eSIM transaction can return.
+  - [How eSIM transactions work](/esim/how-esim-transactions-work): What happens when you download, enable or delete an eSIM profile, why the device must be online, and what each transaction costs.
+  - [How SGP.32 eSIMs work](/esim/how-sgp32-esims-work): Why a change to an SGP.32 eSIM waits until the eSIM checks for it, and what happens if the new eSIM profile can’t connect.
+- Data packages
+  - [Data packages](/data-packages): See your data packages and prices, check which networks they cover, and change a SIM’s data package.
+  - [View your Data Packages and prices](/data-packages/view-your-data-packages-and-prices): See which data packages your company has, how many SIMs use each one, and what data, SMS and monthly fees cost per country.
+  - [Check which networks a data package covers](/data-packages/check-which-networks-a-data-package-covers): See which countries, networks and technologies, such as 4G, NB-IoT and Cat-M1, a data package lets your SIMs use.
+  - [Change a SIM’s data package](/data-packages/change-a-sims-data-package): Move SIMs from one of your data packages to another, and know when the change takes effect.
+  - [Data package types](/data-packages/data-package-types): The data package types in Terminal, what each one charges for and when it suits your devices.
+- Billing
+  - [Billing](/billing): Order SIMs, track your orders, pay invoices and add prepaid credit.
+  - [Order new SIMs](/billing/order-new-sims): Order more SIMs or eSIM profiles from 1oT Terminal for an existing or a new deployment.
+  - [Track or cancel an order](/billing/track-or-cancel-an-order): See your SIM orders and their tracking numbers in Terminal, and what you can and can’t change once you’ve ordered.
+  - [Re-order a previous shipment](/billing/re-order-a-previous-shipment): Order the same SIMs again in a few clicks, with the SIM type, data package and shipping location of an earlier order.
+  - [Find and download an invoice](/billing/find-and-download-an-invoice): Find a 1oT invoice in Terminal and download it as a PDF or Excel file, one at a time or many together.
+  - [Pay an invoice](/billing/pay-an-invoice): Pay a 1oT invoice by card from Terminal, or set up automatic card payments so you don’t have to.
+  - [Switch to prepaid and add credit](/billing/switch-to-prepaid-and-add-credit): Pay for 1oT services in advance by switching your company to a prepaid account, then add credit by card or invoice.
+- Automate
+  - [Automate](/automate): Turn on apps, set up workflows, alerts and Sub-clients, and report on your SIMs' usage and costs.
+  - [Turn on an app in the App Store](/automate/turn-on-an-app-in-the-app-store): Add an app such as Workflow Automation or Productivity Toolkit to your company, see what it costs, and turn it off again.
+  - [Get an email when a SIM goes offline or reaches a limit](/automate/get-an-email-when-a-sim-goes-offline-or-reaches-a-limit): Set up a workflow that emails you when a SIM goes Offline or uses most of its data or SMS limit, so you can act before devices stop.
+  - [Create a workflow](/automate/create-a-workflow): Set up a workflow that watches your SIMs and acts for you, for example putting a SIM Offline or sending you an email when something happens.
+  - [Send notifications to Slack or Microsoft Teams](/automate/send-notifications-to-slack-or-microsoft-teams): Connect Terminal to Slack or Microsoft Teams, then have your workflows post alerts there.
+  - [Workflow triggers and actions](/automate/workflow-triggers-and-actions): Every trigger and automated action you can choose when you create a workflow in Terminal, grouped as Terminal shows them.
+  - [Review Alerts](/automate/review-alerts): See the alerts Terminal raised about your SIMs, filter them, export them, and choose which kinds of alert you see.
+  - [Spot unusual SIM behaviour](/automate/spot-unusual-sim-behaviour): Use Intelligent Connectivity to find SIMs that use far more or less data than usual, jump between networks or move country.
+  - [Analyse usage and costs](/automate/analyse-usage-and-costs): Use the Analytics app to chart data use, SMS and invoices over time, compare periods and download the numbers.
+  - [Build and share a KPI report](/automate/build-and-share-a-kpi-report): Build a report of the numbers that matter to you, get it by email on a schedule, and share it with a link.
+  - [Create a sub-client](/automate/create-a-sub-client): Give one of your customers their own access to Terminal, with only the SIMs you choose.
+  - [Choose what a sub-client can see and do](/automate/choose-what-a-sub-client-can-see-and-do): Set which actions a Sub-client can take on its SIMs, which apps it can use, and whether it sees your brand or 1oT’s.
+- API
+  - [API](/api): Make your first API call, manage API keys and give Sub-clients API access.
+  - [Make your first API call](/api/make-your-first-api-call): Create an API key, get an access token and read one SIM’s details with the 1oT Terminal API.
+  - [Create and manage API keys](/api/create-and-manage-api-keys): Create API keys for your systems, limit them to read-only or to set IP addresses, and delete keys you no longer use.
+  - [Give a sub-client API access](/api/give-a-sub-client-api-access): Let a Sub-client use the 1oT Terminal API for the SIMs you share with them.
+  - [How the 1oT Terminal API works](/api/how-the-1ot-terminal-api-works): What the API can do, how API keys and access tokens fit together, and the limits to design your integration around.
+- Account
+  - [Account](/account): Manage users and permissions, keep your sign-in secure, and see who changed what.
+  - [Add or remove a user](/account/add-or-remove-a-user): Invite a colleague to your company’s Terminal, choose what they can do and which emails they get, or remove someone who has left.
+  - [Set a user’s permissions](/account/set-a-users-permissions): Choose what a colleague can do in Terminal by giving them a user type, and for Operators, the exact actions they’re allowed.
+  - [Reset your password](/account/reset-your-password): Get a new password if you’ve forgotten yours, or change it while you’re signed in.
+  - [Set up two-factor authentication](/account/set-up-two-factor-authentication): Set up two-factor authentication with an authenticator app, keep your backup codes safe, and move it to a new phone.
+  - [Recover access when your 2FA code doesn’t work](/account/recover-access-when-your-2fa-code-doesnt-work): Sign in to 1oT Terminal when your authenticator code is rejected or you’ve lost the phone that makes it.
+  - [Update your company details](/account/update-your-company-details): Change your company’s name, billing address, shipping locations and the people who get invoices and service emails.
+  - [Check who changed what in the Event log](/account/check-who-changed-what-in-the-event-log): Find out who changed a SIM, a user or a setting in Terminal, and when, using the Event log.
+  - [Event log events](/account/event-log-events): Every event type the Event log can show, grouped by what it’s about, with what each one records.
+- Troubleshooting
+  - [Troubleshooting](/troubleshooting): Fix common problems with connections, data limits, eSIM transactions, SMS and location.
+  - [Fix a SIM that won’t connect](/troubleshooting/fix-a-sim-that-wont-connect): Find out why a device can’t get data with its 1oT SIM and get it back online, checking Terminal first and the device second.
+  - [Bring a SIM back online after it reached its data limit](/troubleshooting/bring-a-sim-back-online-after-it-reached-its-data-limit): Raise a SIM’s data limit and put it back to Live, or let it come back by itself at the start of next month.
+  - [Fix sessions that show 0 or 1 byte](/troubleshooting/fix-sessions-that-show-0-or-1-byte): Find out why a SIM’s data sessions use 0 or 1 byte, and fix the device settings that usually cause it.
+  - [Fix a failed or expired eSIM transaction](/troubleshooting/fix-a-failed-or-expired-esim-transaction): Find out why downloading, enabling or deleting an eSIM profile failed, fix the device side and try again.
+  - [Fix an SGP.32 eSIM that doesn’t pick up changes](/troubleshooting/fix-an-sgp32-esim-that-doesnt-pick-up-changes): Check why an eSIM transaction on an SGP.32 eSIM stays Pending, and get the eSIM checking for changes again.
+  - [Find out why SMS content is missing](/troubleshooting/find-out-why-sms-content-is-missing): Why an SMS shows in a SIM’s Session log without its text, and where else to find the content.
+  - [Find out why a SIM shows no location](/troubleshooting/find-out-why-a-sim-shows-no-location): Why a SIM’s map shows no location on its details page, and what you can check or change.
+- Learn
+  - [Learn](/learn): Understand how SIM statuses, data packages, invoices and networks work.
+  - [How SIM statuses and monthly fees work](/learn/how-sim-statuses-and-monthly-fees-work): Why each SIM has a status, how the status decides your monthly fee, and how to choose the right status for SIMs you aren’t using yet.
+  - [How data packages, pools and limits fit together](/learn/how-data-packages-pools-and-limits-fit-together): How a SIM’s data package, a shared data pool and the SIM’s own data limit each control what a SIM can use and what it costs.
+  - [How your monthly invoice is built](/learn/how-your-monthly-invoice-is-built): Which charges make up your monthly 1oT invoice, where each one comes from, and why the total changes from month to month.
+  - [Why usage numbers differ between screens](/learn/why-usage-numbers-differ-between-screens): Why a SIM’s data use can show slightly different totals on the Dashboard, the SIMs list, Analytics and the invoice.
+  - [How a device chooses a network](/learn/how-a-device-chooses-a-network): How a device with a 1oT SIM picks which network to connect to in each country, and why it sometimes switches.
+  - [How SIM location is estimated](/learn/how-sim-location-is-estimated): Why the location Terminal shows for a SIM is an estimate based on cell towers, how accurate it is, and when it’s missing.
+  - [Network technologies and coverage](/learn/network-technologies-and-coverage): What 2G, 4G, 5G, NB-IoT, Cat-M1 and VoLTE mean for your devices, and how coverage differs between countries and networks.
+  - [Glossary](/learn/glossary): The words 1oT Terminal uses for SIMs, statuses, eSIMs, data packages and apps, and what each one means.

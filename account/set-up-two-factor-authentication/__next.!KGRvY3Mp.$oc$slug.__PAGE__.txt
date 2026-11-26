@@ -1,0 +1,44 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1za2-c-8wsgym.js"
+5:"/_next/static/chunks/1o_zpznsbgtrk.js"
+6:"/_next/static/chunks/039b2uykstso8.js"
+7:"/_next/static/chunks/3we6lad2gxc47.js"
+8:I[39756,["$4","$5","$6","$7"],"default"]
+9:I[37457,["$4","$5","$6","$7"],"default"]
+e:"/_next/static/chunks/0y0xgbp7od8j4.js"
+f:"/_next/static/chunks/29flllvhf3uoj.js"
+10:"/_next/static/chunks/1ya73avsaic1g.js"
+11:"/_next/static/chunks/2-abclen1ozhv.js"
+12:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsPage"]
+13:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsTitle"]
+14:"MarkdownCopyButton"
+15:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"$14"]
+16:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsBody"]
+17:I[94157,["$4","$5","$6","$7","$e","$f","$10","$11"],"Heading"]
+18:I[47873,["$4","$5","$6","$7","$e","$f","$10","$11"],"default"]
+1e:"ViewportBoundary"
+1f:I[97367,["$4","$5","$6","$7"],"$1e"]
+20:"MetadataBoundary"
+21:I[97367,["$4","$5","$6","$7"],"$20"]
+22:"$Sreact.suspense"
+23:I[27201,["$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L12",null,{"toc":[{"depth":2,"url":"#before-you-start","title":"Before you start"},{"depth":2,"url":"#set-up-2fa","title":"Set up 2FA"},{"depth":2,"url":"#keep-your-backup-codes","title":"Keep your backup codes"},{"depth":2,"url":"#move-2fa-to-a-new-phone","title":"Move 2FA to a new phone"},{"depth":2,"url":"#if-you-cant-get-a-code","title":"If you can’t get a code"},{"depth":2,"url":"#related","title":"Related"}],"breadcrumb":{"className":"md:hidden"},"tableOfContent":{"single":true},"footer":{"enabled":false},"children":[["$","$L13",null,{"children":"Set up two-factor authentication"}],"$undefined",["$","div",null,{"className":"flex flex-row gap-2 items-center md:hidden","children":["$","$L15",null,{"markdownUrl":"/llms.mdx/docs/account/set-up-two-factor-authentication/content.md","className":"min-h-11 docs-copy-mobile","children":"Copy page"}]}],["$","$L16",null,{"children":["$undefined",[["$","p",null,{"children":"Set up two-factor authentication (2FA) so a password alone isn’t enough to sign in to Terminal. On 1oT Terminal, every user must set up 2FA."}],"\n",["$","$L17",null,{"as":"h2","id":"before-you-start","children":"Before you start"}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":"You have an authenticator app that supports time-based codes (TOTP), such as Google Authenticator, on your phone."}],"\n"]}],"\n",["$","$L17",null,{"as":"h2","id":"set-up-2fa","children":"Set up 2FA"}],"\n",["$","p",null,{"children":"Terminal asks you to set up 2FA the first time you sign in, or when you create your account."}],"\n",["$","ol",null,{"children":["\n",["$","li",null,{"children":"Open your authenticator app and add a new account."}],"\n",["$","li",null,{"children":"Scan the QR code Terminal shows, or enter the set-up key by hand."}],"\n",["$","li",null,{"children":["In ",["$","strong",null,{"children":"Enter the 6-digit authentication code"}],", enter the code the app shows."]}],"\n",["$","li",null,{"children":["Select ",["$","strong",null,{"children":"Verify"}],"."]}],"\n"]}],"\n",["$","p",null,{"children":["Terminal shows ",["$","strong",null,{"children":"Two-factor authentication has been enabled"}],". From now on, after your password, Terminal asks for the ",["$","strong",null,{"children":"6-digit authentication code"}]," from the app."]}],"\n","\n",["$","$L17",null,{"as":"h2","id":"keep-your-backup-codes","children":"Keep your backup codes"}],"\n",["$","p",null,{"children":"Backup codes let you sign in if you lose your phone. Each code works once."}],"\n",["$","ol",null,{"children":["\n",["$","li",null,{"children":["Select your profile icon, then ",["$","strong",null,{"children":"Settings"}],", and open the ",["$","strong",null,{"children":"Account"}]," tab."]}],"\n",["$","li",null,{"children":["Under ",["$","strong",null,{"children":"Two-factor authentication (2FA)"}],", select ",["$","strong",null,{"children":"View backup codes"}],"."]}],"\n",["$","li",null,{"children":["Select ",["$","strong",null,{"children":"Download codes"}]," or ",["$","strong",null,{"children":"Print codes"}],", and keep them somewhere safe."]}],"\n"]}],"\n",["$","p",null,{"children":["When you run low, select ",["$","strong",null,{"children":"Generate new codes"}],". The old codes then stop working. "]}],"\n",["$","$L17",null,{"as":"h2","id":"move-2fa-to-a-new-phone","children":"Move 2FA to a new phone"}],"\n",["$","ol",null,{"children":["\n",["$","li",null,{"children":["On the ",["$","strong",null,{"children":"Account"}]," tab, under ",["$","strong",null,{"children":"Two-factor authentication (2FA)"}],", select ",["$","strong",null,{"children":"Reset QR code"}],"."]}],"\n",["$","li",null,{"children":"Confirm, then scan the new QR code with the app on your new phone and enter the code."}],"\n"]}],"\n",["$","p",null,{"children":"The old phone’s codes stop working."}],"\n",["$","$L17",null,{"as":"h2","id":"if-you-cant-get-a-code","children":"If you can’t get a code"}],"\n",["$","p",null,{"children":["On the sign-in page, select ",["$","strong",null,{"children":"Can’t access your device?"}]," and enter a backup code. If you have no backup codes, see ",["$","$L18",null,{"href":"/account/recover-access-when-your-2fa-code-doesnt-work","children":"Recover access when your 2FA code doesn’t work"}],"."]}],"\n","$L19","\n","$L1a"]]}]]}],["$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$c"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"account/set-up-two-factor-authentication","s":["api","llms-full.txt","llms.mdx","llms.txt","og"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(docs)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Set up two-factor authentication – 1oT Terminal Docs"}],["$","meta","1",{"name":"description","content":"Set up two-factor authentication with an authenticator app, keep your backup codes safe, and move it to a new phone."}],["$","link","2",{"rel":"canonical","href":"https://docs.1ot.com/account/set-up-two-factor-authentication"}],["$","meta","3",{"property":"og:title","content":"Set up two-factor authentication"}],["$","meta","4",{"property":"og:description","content":"Set up two-factor authentication with an authenticator app, keep your backup codes safe, and move it to a new phone."}],["$","meta","5",{"property":"og:url","content":"https://docs.1ot.com/account/set-up-two-factor-authentication"}],["$","meta","6",{"property":"og:image","content":"https://docs.1ot.com/og/docs/account/set-up-two-factor-authentication/image.png"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"Set up two-factor authentication"}],["$","meta","9",{"name":"twitter:description","content":"Set up two-factor authentication with an authenticator app, keep your backup codes safe, and move it to a new phone."}],["$","meta","10",{"name":"twitter:image","content":"https://docs.1ot.com/og/docs/account/set-up-two-factor-authentication/image.png"}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.1nf3dvyllhs0n.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@24","v":null,"s":"$c"}},"a":"$@25","u":"$@26","b":"N3Za9OrWztITLsrmg04pp"}
+27:I[97367,["$4","$5","$6","$7"],"OutletBoundary"]
+19:["$","$L17",null,{"as":"h2","id":"related","children":"Related"}]
+1a:["$","ul",null,{"children":["\n",["$","li",null,{"children":["$","$L18",null,{"href":"/account/recover-access-when-your-2fa-code-doesnt-work","children":"Recover access when your 2FA code doesn’t work"}]}],"\n",["$","li",null,{"children":["$","$L18",null,{"href":"/account/reset-your-password","children":"Reset your password"}]}],"\n",["$","li",null,{"children":["$","$L18",null,{"href":"/account/add-or-remove-a-user","children":"Add or remove a user"}]}],"\n"]}]
+1b:["$","script","script-0",{"src":"/_next/static/chunks/2-abclen1ozhv.js","async":true}]
+1c:["$","$L27",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
+26:true
+c:300
+28:null
+c:C
+25:0
+a:"$undefined"
+24:"$undefined"
+1d:"$undefined"

@@ -1,0 +1,46 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1za2-c-8wsgym.js"
+5:"/_next/static/chunks/1o_zpznsbgtrk.js"
+6:"/_next/static/chunks/039b2uykstso8.js"
+7:"/_next/static/chunks/3we6lad2gxc47.js"
+8:I[39756,["$4","$5","$6","$7"],"default"]
+9:I[37457,["$4","$5","$6","$7"],"default"]
+e:"/_next/static/chunks/0y0xgbp7od8j4.js"
+f:"/_next/static/chunks/29flllvhf3uoj.js"
+10:"/_next/static/chunks/1ya73avsaic1g.js"
+11:"/_next/static/chunks/2-abclen1ozhv.js"
+12:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsPage"]
+13:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsTitle"]
+14:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsDescription"]
+15:"MarkdownCopyButton"
+16:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"$15"]
+17:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsBody"]
+18:I[22016,["$4","$5","$6","$7","$e","$f","$10","$11"],""]
+20:"ViewportBoundary"
+21:I[97367,["$4","$5","$6","$7"],"$20"]
+22:"MetadataBoundary"
+23:I[97367,["$4","$5","$6","$7"],"$22"]
+24:"$Sreact.suspense"
+25:I[27201,["$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L12",null,{"toc":[],"breadcrumb":{"className":"md:hidden"},"tableOfContent":{"single":true},"footer":{"enabled":false},"children":[["$","$L13",null,{"children":"Account"}],["$","$L14",null,{"className":"mb-0","children":"Manage users and permissions, keep your sign-in secure, and see who changed what."}],["$","div",null,{"className":"flex flex-row gap-2 items-center md:hidden","children":["$","$L16",null,{"markdownUrl":"/llms.mdx/docs/account/content.md","className":"min-h-11 docs-copy-mobile","children":"Copy page"}]}],["$","$L17",null,{"children":[["$","nav",null,{"aria-label":"Articles in Account","children":["$","ol",null,{"className":"category-articles","children":[["$","li","/account/add-or-remove-a-user",{"children":["$","$L18",null,{"href":"/account/add-or-remove-a-user","className":"category-article","children":[["$","span",null,{"className":"category-article-number","aria-hidden":"true","children":"01"}],["$","span",null,{"children":[["$","span",null,{"className":"category-article-title","children":"Add or remove a user"}],["$","span",null,{"className":"category-article-description","children":"Invite a colleague to your company’s Terminal, choose what they can do and which emails they get, or remove someone who has left."}]]}]]}]}],["$","li","/account/set-a-users-permissions",{"children":["$","$L18",null,{"href":"/account/set-a-users-permissions","className":"category-article","children":[["$","span",null,{"className":"category-article-number","aria-hidden":"true","children":"02"}],["$","span",null,{"children":[["$","span",null,{"className":"category-article-title","children":"Set a user’s permissions"}],["$","span",null,{"className":"category-article-description","children":"Choose what a colleague can do in Terminal by giving them a user type, and for Operators, the exact actions they’re allowed."}]]}]]}]}],["$","li","/account/reset-your-password",{"children":["$","$L18",null,{"href":"/account/reset-your-password","className":"category-article","children":[["$","span",null,{"className":"category-article-number","aria-hidden":"true","children":"03"}],["$","span",null,{"children":[["$","span",null,{"className":"category-article-title","children":"Reset your password"}],["$","span",null,{"className":"category-article-description","children":"Get a new password if you’ve forgotten yours, or change it while you’re signed in."}]]}]]}]}],["$","li","/account/set-up-two-factor-authentication",{"children":["$","$L18",null,{"href":"/account/set-up-two-factor-authentication","className":"category-article","children":[["$","span",null,{"className":"category-article-number","aria-hidden":"true","children":"04"}],["$","span",null,{"children":[["$","span",null,{"className":"category-article-title","children":"Set up two-factor authentication"}],["$","span",null,{"className":"category-article-description","children":"Set up two-factor authentication with an authenticator app, keep your backup codes safe, and move it to a new phone."}]]}]]}]}],["$","li","/account/recover-access-when-your-2fa-code-doesnt-work",{"children":["$","$L18",null,{"href":"/account/recover-access-when-your-2fa-code-doesnt-work","className":"category-article","children":[["$","span",null,{"className":"category-article-number","aria-hidden":"true","children":"05"}],["$","span",null,{"children":[["$","span",null,{"className":"category-article-title","children":"Recover access when your 2FA code doesn’t work"}],["$","span",null,{"className":"category-article-description","children":"Sign in to 1oT Terminal when your authenticator code is rejected or you’ve lost the phone that makes it."}]]}]]}]}],["$","li","/account/update-your-company-details",{"children":["$","$L18",null,{"href":"/account/update-your-company-details","className":"category-article","children":[["$","span",null,{"className":"category-article-number","aria-hidden":"true","children":"06"}],["$","span",null,{"children":[["$","span",null,{"className":"category-article-title","children":"Update your company details"}],"$L19"]}]]}]}],"$L1a","$L1b"]}]}],"$L1c"]}]]}],["$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$c"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"account","s":["api","llms-full.txt","llms.mdx","llms.txt","og"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(docs)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Account – 1oT Terminal Docs"}],["$","meta","1",{"name":"description","content":"Manage users and permissions, keep your sign-in secure, and see who changed what."}],["$","link","2",{"rel":"canonical","href":"https://docs.1ot.com/account"}],["$","meta","3",{"property":"og:title","content":"Account"}],["$","meta","4",{"property":"og:description","content":"Manage users and permissions, keep your sign-in secure, and see who changed what."}],["$","meta","5",{"property":"og:url","content":"https://docs.1ot.com/account"}],["$","meta","6",{"property":"og:image","content":"https://docs.1ot.com/og/docs/account/image.png"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"Account"}],["$","meta","9",{"name":"twitter:description","content":"Manage users and permissions, keep your sign-in secure, and see who changed what."}],["$","meta","10",{"name":"twitter:image","content":"https://docs.1ot.com/og/docs/account/image.png"}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.1nf3dvyllhs0n.svg","sizes":"any","type":"image/svg+xml"}],["$","$L25","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@26","v":null,"s":"$c"}},"a":"$@27","u":"$@28","b":"N3Za9OrWztITLsrmg04pp"}
+29:I[97367,["$4","$5","$6","$7"],"OutletBoundary"]
+19:["$","span",null,{"className":"category-article-description","children":"Change your company’s name, billing address, shipping locations and the people who get invoices and service emails."}]
+1a:["$","li","/account/check-who-changed-what-in-the-event-log",{"children":["$","$L18",null,{"href":"/account/check-who-changed-what-in-the-event-log","className":"category-article","children":[["$","span",null,{"className":"category-article-number","aria-hidden":"true","children":"07"}],["$","span",null,{"children":[["$","span",null,{"className":"category-article-title","children":"Check who changed what in the Event log"}],["$","span",null,{"className":"category-article-description","children":"Find out who changed a SIM, a user or a setting in Terminal, and when, using the Event log."}]]}]]}]}]
+1b:["$","li","/account/event-log-events",{"children":["$","$L18",null,{"href":"/account/event-log-events","className":"category-article","children":[["$","span",null,{"className":"category-article-number","aria-hidden":"true","children":"08"}],["$","span",null,{"children":[["$","span",null,{"className":"category-article-title","children":"Event log events"}],["$","span",null,{"className":"category-article-description","children":"Every event type the Event log can show, grouped by what it’s about, with what each one records."}]]}]]}]}]
+1c:"$undefined"
+1d:["$","script","script-0",{"src":"/_next/static/chunks/2-abclen1ozhv.js","async":true}]
+1e:["$","$L29",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+28:true
+c:300
+2a:null
+c:C
+27:0
+a:"$undefined"
+26:"$undefined"
+1f:"$undefined"

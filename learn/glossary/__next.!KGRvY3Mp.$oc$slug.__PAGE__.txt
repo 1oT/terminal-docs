@@ -1,0 +1,62 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1za2-c-8wsgym.js"
+5:"/_next/static/chunks/1o_zpznsbgtrk.js"
+6:"/_next/static/chunks/039b2uykstso8.js"
+7:"/_next/static/chunks/3we6lad2gxc47.js"
+8:I[39756,["$4","$5","$6","$7"],"default"]
+9:I[37457,["$4","$5","$6","$7"],"default"]
+e:"/_next/static/chunks/0y0xgbp7od8j4.js"
+f:"/_next/static/chunks/29flllvhf3uoj.js"
+10:"/_next/static/chunks/1ya73avsaic1g.js"
+11:"/_next/static/chunks/2-abclen1ozhv.js"
+12:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsPage"]
+13:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsTitle"]
+14:"MarkdownCopyButton"
+15:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"$14"]
+16:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsBody"]
+17:I[47873,["$4","$5","$6","$7","$e","$f","$10","$11"],"default"]
+2f:"ViewportBoundary"
+30:I[97367,["$4","$5","$6","$7"],"$2f"]
+31:"MetadataBoundary"
+32:I[97367,["$4","$5","$6","$7"],"$31"]
+33:"$Sreact.suspense"
+34:I[27201,["$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L12",null,{"toc":[{"depth":2,"url":"#related","title":"Related"}],"breadcrumb":{"className":"md:hidden"},"tableOfContent":{"single":true},"footer":{"enabled":false},"children":[["$","$L13",null,{"children":"Glossary"}],"$undefined",["$","div",null,{"className":"flex flex-row gap-2 items-center md:hidden","children":["$","$L15",null,{"markdownUrl":"/llms.mdx/docs/learn/glossary/content.md","className":"min-h-11 docs-copy-mobile","children":"Copy page"}]}],["$","$L16",null,{"children":["$undefined",[["$","p",null,{"children":["The terms used in 1oT Terminal and these docs, in alphabetical order. For standard telecom terms such as ICCID, EID, IMSI, IMEI and APN, see the ",["$","$L17",null,{"href":"https://www.1ot.com/resources/glossary","children":"1oT glossary"}],"."]}],"\n",["$","div",null,{"className":"relative overflow-auto prose-no-margin my-6","tabIndex":0,"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"Term"}],["$","th",null,{"children":"Meaning"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"1oT Terminal"}]}],["$","td",null,{"children":"1oT’s web app for managing your SIMs. Called Terminal for short."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Alert"}]}],["$","td",null,{"children":"A message in Terminal about something that happened to your SIMs, such as a SIM reaching its data limit."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"App"}]}],["$","td",null,{"children":"An extra feature you turn on in the App Store, such as Diagnostics or Analytics. Some apps cost a monthly fee."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"App Store"}]}],["$","td",null,{"children":"The page where you turn apps on and off."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Automatic billing date"}]}],["$","td",null,{"children":"The date a new SIM leaves Shipping and starts to cost a monthly fee, even if no one used it."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"CDR (call detail record)"}]}],["$","td",null,{"children":"A usage record a telecom sends 1oT after a data session or SMS, often in batches. Also called a usage record."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Close a SIM"}]}],["$","td",null,{"children":"Stop a SIM for good. A closed SIM can’t be used again."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Company"}]}],["$","td",null,{"children":"Your organisation’s account in Terminal. All your users and SIMs belong to it."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Coverage Plan"}]}],["$","td",null,{"children":"The countries and networks a data package’s SIMs can use, and their prices."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Custom fields"}]}],["$","td",null,{"children":"Extra columns you add to the SIMs list to store your own information, such as a customer ID."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Data limit"}]}],["$","td",null,{"children":"The most data one SIM can use in a month. When it reaches the limit, Terminal puts it Offline."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Data package"}]}],["$","td",null,{"children":"The price plan your SIMs are on. It sets monthly fees, data and SMS prices, and coverage."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Default Carrier"}]}],["$","td",null,{"children":"The eSIM profile that stays on an M2M eSIM for good, so the device can always connect."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"eSIM"}]}],["$","td",null,{"children":"A SIM that can hold several eSIM profiles and switch between them without being replaced."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"eSIM Compatibility Test"}]}],"$L18"]}],"$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]]}]}],"\n","\n","$L2a","\n","$L2b"]]}]]}],["$L2c"],"$L2d"]}],"p":"$@2e","v":null,"s":"$c"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"learn/glossary","s":["api","llms-full.txt","llms.mdx","llms.txt","og"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(docs)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L30",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}]]}],["$","$L32",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$33",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Glossary – 1oT Terminal Docs"}],["$","meta","1",{"name":"description","content":"The words 1oT Terminal uses for SIMs, statuses, eSIMs, data packages and apps, and what each one means."}],["$","link","2",{"rel":"canonical","href":"https://docs.1ot.com/learn/glossary"}],["$","meta","3",{"property":"og:title","content":"Glossary"}],["$","meta","4",{"property":"og:description","content":"The words 1oT Terminal uses for SIMs, statuses, eSIMs, data packages and apps, and what each one means."}],["$","meta","5",{"property":"og:url","content":"https://docs.1ot.com/learn/glossary"}],["$","meta","6",{"property":"og:image","content":"https://docs.1ot.com/og/docs/learn/glossary/image.png"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"Glossary"}],["$","meta","9",{"name":"twitter:description","content":"The words 1oT Terminal uses for SIMs, statuses, eSIMs, data packages and apps, and what each one means."}],["$","meta","10",{"name":"twitter:image","content":"https://docs.1ot.com/og/docs/learn/glossary/image.png"}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.1nf3dvyllhs0n.svg","sizes":"any","type":"image/svg+xml"}],["$","$L34","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@35","v":null,"s":"$c"}},"a":"$@36","u":"$@37","b":"N3Za9OrWztITLsrmg04pp"}
+38:I[94157,["$4","$5","$6","$7","$e","$f","$10","$11"],"Heading"]
+39:I[97367,["$4","$5","$6","$7"],"OutletBoundary"]
+18:["$","td",null,{"children":"A test that checks a device can download, enable and delete eSIM profiles."}]
+19:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"eSIM profile"}]}],["$","td",null,{"children":"The part of an eSIM that connects it through one telecom. An eSIM can hold several."}]]}]
+1a:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"eSIM transaction"}]}],["$","td",null,{"children":"A change to an eSIM’s profiles: download, enable or delete."}]]}]
+1b:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Event log"}]}],["$","td",null,{"children":"The list of every change made in Terminal, who made it and when."}]]}]
+1c:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Group"}]}],["$","td",null,{"children":"A set of SIMs. Each SIM is in one group."}]]}]
+1d:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"IMEI lock"}]}],["$","td",null,{"children":"A setting that puts a SIM Offline if it’s used in a different device."}]]}]
+1e:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Intelligent Connectivity"}]}],["$","td",null,{"children":"An app that checks your SIMs every day and flags unusual behaviour."}]]}]
+1f:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Label"}]}],["$","td",null,{"children":"A tag you add to SIMs to sort and find them. A SIM can have several labels."}]]}]
+20:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Order"}]}],["$","td",null,{"children":"A request for new SIMs, placed in Terminal."}]]}]
+21:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Pool"}]}],["$","td",null,{"children":"Data shared by all SIMs on a pooled data package."}]]}]
+22:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Postpaid"}]}],["$","td",null,{"children":"You pay an invoice after the month’s use."}]]}]
+23:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Prepaid"}]}],["$","td",null,{"children":"You add credit first, and Terminal takes charges from it."}]]}]
+24:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"RADIUS accounting messages"}]}],["$","td",null,{"children":"Messages a telecom sends 1oT as a data session starts, runs and ends. They let Terminal show usage close to real time."}]]}]
+25:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Reset a SIM"}]}],["$","td",null,{"children":"Make a SIM register on the network again. It’s offline for about 10 minutes."}]]}]
+26:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"SIM status"}]}],["$","td",null,{"children":"Whether a SIM can connect and what it costs each month: Shipping, Test, Live-ready, Live, Offline or Closed."}]]}]
+27:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"SMS limit"}]}],["$","td",null,{"children":"The most SMS one SIM can send in a month."}]]}]
+28:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Sub-client"}]}],["$","td",null,{"children":"A customer of yours who gets their own access to Terminal, with only the SIMs you share."}]]}]
+29:["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Workflow"}]}],["$","td",null,{"children":"A rule you set up that acts on SIMs when something happens, such as emailing you when a SIM goes Offline."}]]}]
+2a:["$","$L38",null,{"as":"h2","id":"related","children":"Related"}]
+2b:["$","ul",null,{"children":["\n",["$","li",null,{"children":["$","$L17",null,{"href":"/sims/sim-statuses","children":"SIM statuses"}]}],"\n",["$","li",null,{"children":["$","$L17",null,{"href":"/get-started/how-1ot-terminal-works","children":"How 1oT Terminal works"}]}],"\n",["$","li",null,{"children":["$","$L17",null,{"href":"/data-packages/data-package-types","children":"Data package types"}]}],"\n"]}]
+2c:["$","script","script-0",{"src":"/_next/static/chunks/2-abclen1ozhv.js","async":true}]
+2d:["$","$L39",null,{"children":["$","$33",null,{"name":"Next.MetadataOutlet","children":"$@3a"}]}]
+37:true
+c:300
+3a:null
+c:C
+36:0
+a:"$undefined"
+35:"$undefined"
+2e:"$undefined"

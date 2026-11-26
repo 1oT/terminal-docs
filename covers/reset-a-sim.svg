@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <style>
+    /* Same greys as the docs site (src/app/global.css). Inline in a page, the
+       site's own tokens win, so the cover follows the site's theme switch.
+       Opened as a file, it uses these and follows the system setting. */
+    svg:root {
+      --grey-50: oklch(0.982 0 0);
+      --grey-200: oklch(0.925 0 0);
+      --grey-500: oklch(0.54 0 0);
+      --grey-900: oklch(0.2 0 0);
+    }
+    @media (prefers-color-scheme: dark) {
+      svg:root {
+        --grey-50: oklch(0.18 0 0);
+        --grey-200: oklch(0.255 0 0);
+        --grey-500: oklch(0.64 0 0);
+        --grey-900: oklch(0.97 0 0);
+      }
+    }
+    .cover-bg { fill: var(--grey-50); }
+    .cover-guide { fill: none; stroke: var(--grey-200); stroke-width: 1; }
+    .cover-line { fill: none; stroke: var(--grey-900); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .cover-hidden { fill: none; stroke: var(--grey-500); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 6 7; }
+    .cover-mark { fill: var(--grey-900); }
+  </style>
+  <rect class="cover-bg" width="640" height="400"/>
+  <rect class="cover-guide" x="32" y="32" width="576" height="336"/>
+  <line class="cover-guide" x1="96" y1="32" x2="96" y2="368"/>
+  <line class="cover-guide" x1="544" y1="32" x2="544" y2="368"/>
+  <line class="cover-guide" x1="320" y1="32" x2="320" y2="368"/>
+  <line class="cover-guide" x1="32" y1="200" x2="608" y2="200"/>
+  <line class="cover-guide" x1="32" y1="368" x2="608" y2="32"/>
+  <circle class="cover-mark" cx="140" cy="285" r="6.5"/>
+  <path class="cover-line" d="M140 285 H320 A85 85 0 0 0 320 115"/>
+  <path class="cover-hidden" d="M320 115 A85 85 0 0 0 320 285"/>
+  <line class="cover-line" x1="320" y1="285" x2="495" y2="285"/>
+  <path class="cover-mark" d="M501 285 L481 293 L481 277 Z"/>
+  <circle class="cover-mark" cx="320" cy="200" r="5"/>
+</svg>

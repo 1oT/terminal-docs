@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290"><style>
+    /* Same greys as the docs site (src/app/global.css). Inline in a page, the
+       site's own tokens win, so the drawing follows the theme switch.
+       Opened as a file, it uses these and follows the system setting. */
+    svg:root { --grey-0: oklch(1 0 0); --grey-50: oklch(0.982 0 0); --grey-100: oklch(0.962 0 0); --grey-200: oklch(0.925 0 0); --grey-300: oklch(0.87 0 0); --grey-500: oklch(0.54 0 0); --grey-700: oklch(0.37 0 0); --grey-900: oklch(0.2 0 0); }
+    @media (prefers-color-scheme: dark) { svg:root { --grey-0: oklch(0.145 0 0); --grey-50: oklch(0.18 0 0); --grey-100: oklch(0.21 0 0); --grey-200: oklch(0.255 0 0); --grey-300: oklch(0.34 0 0); --grey-500: oklch(0.64 0 0); --grey-700: oklch(0.83 0 0); --grey-900: oklch(0.97 0 0); } }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .d-b { font-size: 18px; font-weight: 600; fill: var(--grey-900); }
+    .d-l { font-size: 16px; fill: var(--grey-700); }
+    .d-g { font-size: 15px; fill: var(--grey-500); }
+    .d-node { fill: var(--grey-0); stroke: var(--grey-300); stroke-width: 1.5; }
+    .d-decision { stroke: var(--grey-900); }
+    .d-group { fill: var(--grey-50); stroke: var(--grey-200); stroke-width: 1.5; }
+    .d-soft { fill: var(--grey-100); stroke: var(--grey-300); stroke-width: 1.5; }
+    .d-solid { fill: var(--grey-900); }
+    .d-you { fill: none; stroke: var(--grey-900); stroke-width: 2; }
+    .d-auto { fill: none; stroke: var(--grey-500); stroke-width: 2; stroke-dasharray: 6 5; }
+    .d-head { fill: var(--grey-900); }
+    .d-head-auto { fill: var(--grey-500); }
+  </style><defs><marker id="dg-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-head" d="M0 0L10 5L0 10z"/></marker><marker id="dg-d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-head-auto" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect x="40" y="80" class="d-soft" rx="8"/>
+<text class="d-b" x="388" y="115" text-anchor="middle">Offline for 29 days</text>
+<path d="M736 80H752a8 8 0 0 1 8 8V128a8 8 0 0 1-8 8H736z" class="d-solid"/>
+<path class="d-you" d="M748 70V56" />
+<text class="d-b" x="760" y="46" text-anchor="end">Live for 1 day</text>
+<text class="d-g" x="40" y="160">Day 1</text><text class="d-g" x="760" y="160" text-anchor="end">Day 30</text>
+<path class="d-you" d="M400 172V200" marker-end="url(#dg-a)"/>
+<rect class="d-group" x="40" y="205" rx="12"/>
+<text class="d-b" x="64" y="234">You pay the Live fee for the whole month</text>
+<text class="d-l" x="64" y="260">Terminal charges the highest paid status the SIM had: Live, then Live-ready, then Offline.</text>
+</svg>

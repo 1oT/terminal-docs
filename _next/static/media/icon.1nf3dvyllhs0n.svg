@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-21 -8.5 99 99">
+  <!-- The "1" from the 1oT logo: green flag, black bar (white in dark mode). -->
+  <style>
+    .bar { fill: #000000; }
+    @media (prefers-color-scheme: dark) {
+      .bar { fill: #ffffff; }
+    }
+  </style>
+  <polygon fill="#00D799" points="35.2,39.8 0,39.7 35.2,0.1" />
+  <path class="bar" d="M35.2,0.1h21.6v82.2H35.2V0.1z" />
+</svg>

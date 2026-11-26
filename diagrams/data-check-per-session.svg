@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 530"><style>
+    /* Same greys as the docs site (src/app/global.css). Inline in a page, the
+       site's own tokens win, so the drawing follows the theme switch.
+       Opened as a file, it uses these and follows the system setting. */
+    svg:root { --grey-0: oklch(1 0 0); --grey-50: oklch(0.982 0 0); --grey-100: oklch(0.962 0 0); --grey-200: oklch(0.925 0 0); --grey-300: oklch(0.87 0 0); --grey-500: oklch(0.54 0 0); --grey-700: oklch(0.37 0 0); --grey-900: oklch(0.2 0 0); }
+    @media (prefers-color-scheme: dark) { svg:root { --grey-0: oklch(0.145 0 0); --grey-50: oklch(0.18 0 0); --grey-100: oklch(0.21 0 0); --grey-200: oklch(0.255 0 0); --grey-300: oklch(0.34 0 0); --grey-500: oklch(0.64 0 0); --grey-700: oklch(0.83 0 0); --grey-900: oklch(0.97 0 0); } }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .d-b { font-size: 18px; font-weight: 600; fill: var(--grey-900); }
+    .d-l { font-size: 16px; fill: var(--grey-700); }
+    .d-g { font-size: 15px; fill: var(--grey-500); }
+    .d-node { fill: var(--grey-0); stroke: var(--grey-300); stroke-width: 1.5; }
+    .d-decision { stroke: var(--grey-900); }
+    .d-group { fill: var(--grey-50); stroke: var(--grey-200); stroke-width: 1.5; }
+    .d-soft { fill: var(--grey-100); stroke: var(--grey-300); stroke-width: 1.5; }
+    .d-solid { fill: var(--grey-900); }
+    .d-you { fill: none; stroke: var(--grey-900); stroke-width: 2; }
+    .d-auto { fill: none; stroke: var(--grey-500); stroke-width: 2; stroke-dasharray: 6 5; }
+    .d-head { fill: var(--grey-900); }
+    .d-head-auto { fill: var(--grey-500); }
+  </style><defs><marker id="dg-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-head" d="M0 0L10 5L0 10z"/></marker><marker id="dg-d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-head-auto" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect class="d-group" x="65" y="20" rx="25"/><text class="d-b" x="230" y="51" text-anchor="middle">A SIM starts a data session</text>
+<rect class="d-node d-decision" x="65" y="110" rx="8"/><text class="d-b" x="230" y="146" text-anchor="middle">1. Is the SIM at its data limit?</text>
+<rect class="d-group" x="65" y="230" rx="8"/><text class="d-l" x="230" y="257" text-anchor="middle">2. Count the data against the pool</text><text class="d-l" x="230" y="277" text-anchor="middle">or the package allowance</text>
+<rect class="d-node d-decision" x="65" y="350" rx="8"/><text class="d-b" x="230" y="378" text-anchor="middle">3. Is the data above what</text><text class="d-b" x="230" y="400" text-anchor="middle">the package includes?</text>
+<rect class="d-group" x="65" y="450" rx="8"/><text class="d-l" x="230" y="477" text-anchor="middle">The part above is charged at the</text><text class="d-l" x="230" y="497" text-anchor="middle">package's price for that country</text>
+<rect class="d-group" x="500" y="100" rx="8"/><text class="d-l" x="520" y="130">The SIM can't use data.</text><text class="d-l" x="520" y="150">Terminal puts it Offline until</text><text class="d-l" x="520" y="170">the next month.</text>
+<rect class="d-group" x="500" y="350" rx="8"/><text class="d-l" x="520" y="385">Nothing extra to pay.</text>
+<path class="d-you" d="M230 70V108" marker-end="url(#dg-a)"/>
+<path class="d-you" d="M395 140H498" marker-end="url(#dg-a)"/><text class="d-b" x="447" y="130" text-anchor="middle">Yes</text>
+<path class="d-you" d="M230 170V228" marker-end="url(#dg-a)"/><text class="d-b" x="244" y="205">No</text>
+<path class="d-you" d="M230 290V348" marker-end="url(#dg-a)"/>
+<path class="d-you" d="M395 380H498" marker-end="url(#dg-a)"/><text class="d-b" x="447" y="370" text-anchor="middle">No</text>
+<path class="d-you" d="M230 410V448" marker-end="url(#dg-a)"/><text class="d-b" x="244" y="436">Yes</text>
+</svg>

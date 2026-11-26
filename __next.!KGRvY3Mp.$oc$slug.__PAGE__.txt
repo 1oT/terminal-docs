@@ -1,0 +1,219 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1za2-c-8wsgym.js"
+5:"/_next/static/chunks/1o_zpznsbgtrk.js"
+6:"/_next/static/chunks/039b2uykstso8.js"
+7:"/_next/static/chunks/3we6lad2gxc47.js"
+8:I[39756,["$4","$5","$6","$7"],"default"]
+9:I[37457,["$4","$5","$6","$7"],"default"]
+e:"/_next/static/chunks/0y0xgbp7od8j4.js"
+f:"/_next/static/chunks/29flllvhf3uoj.js"
+10:"/_next/static/chunks/1ya73avsaic1g.js"
+11:"/_next/static/chunks/2-abclen1ozhv.js"
+12:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsPage"]
+13:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsTitle"]
+14:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsDescription"]
+15:"MarkdownCopyButton"
+16:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"$15"]
+17:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsBody"]
+18:I[94157,["$4","$5","$6","$7","$e","$f","$10","$11"],"Heading"]
+19:I[22016,["$4","$5","$6","$7","$e","$f","$10","$11"],""]
+23:"ViewportBoundary"
+24:I[97367,["$4","$5","$6","$7"],"$23"]
+25:"MetadataBoundary"
+26:I[97367,["$4","$5","$6","$7"],"$25"]
+27:"$Sreact.suspense"
+28:I[27201,["$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+1a:T4cb,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  
+  <rect class="cover-bg" width="640" height="400"/>
+  <rect class="cover-guide" x="32" y="32" width="576" height="336"/>
+  <line class="cover-guide" x1="96" y1="32" x2="96" y2="368"/>
+  <line class="cover-guide" x1="544" y1="32" x2="544" y2="368"/>
+  <line class="cover-guide" x1="320" y1="32" x2="320" y2="368"/>
+  <line class="cover-guide" x1="32" y1="200" x2="608" y2="200"/>
+  <circle class="cover-mark" cx="150" cy="200" r="6.5"/>
+  <line class="cover-line" x1="150" y1="200" x2="342" y2="200"/>
+  <path class="cover-mark" d="M207 200 L192 207 L192 193 Z"/>
+  <path class="cover-mark" d="M257 200 L242 207 L242 193 Z"/>
+  <path class="cover-mark" d="M307 200 L292 207 L292 193 Z"/>
+  <line class="cover-line" x1="336" y1="212" x2="348" y2="188"/>
+  <line class="cover-line" x1="362" y1="212" x2="374" y2="188"/>
+  <line class="cover-hidden" x1="370" y1="200" x2="418" y2="200"/>
+  <path class="cover-line" d="M478.8 178.8 A30 30 0 0 0 478.8 221.2"/>
+  <path class="cover-line" d="M461.1 161.1 A55 55 0 0 0 461.1 238.9"/>
+  <path class="cover-line" d="M443.4 143.4 A80 80 0 0 0 443.4 256.6"/>
+  <circle class="cover-mark" cx="500" cy="200" r="6.5"/>
+</svg>
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L12",null,{"toc":[{"depth":2,"url":"#popular","title":"Popular"},{"depth":2,"url":"#1ot-terminal-basics","title":"1oT Terminal basics"}],"breadcrumb":{"className":"md:hidden"},"tableOfContent":{"single":true},"footer":{"enabled":false},"children":[["$","$L13",null,{"children":"1oT Terminal Docs"}],["$","$L14",null,{"className":"mb-0","children":"Guides, reference and explanations for managing your SIMs and eSIMs in 1oT Terminal."}],["$","div",null,{"className":"flex flex-row gap-2 items-center md:hidden","children":["$","$L16",null,{"markdownUrl":"/llms.mdx/docs/content.md","className":"min-h-11 docs-copy-mobile","children":"Copy page"}]}],["$","$L17",null,{"children":["$undefined",[["$","$L18",null,{"as":"h2","id":"popular","children":"Popular"}],"\n",["$","p",null,{"children":"The pages our customers open most, based on what they ask support about."}],"\n",["$","div",null,{"className":"visual-cards not-prose","children":[["$","$L19",null,{"href":"/troubleshooting/fix-a-sim-that-wont-connect","className":"visual-card","children":[["$","div",null,{"className":"visual-card-cover","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$1a"}}],["$","div",null,{"className":"visual-card-text","children":[["$","h3",null,{"children":"Fix a SIM that won’t connect"}],["$","p",null,{"children":"Work through the checks that narrow down a connection problem."}]]}]]}],["$","$L19",null,{"href":"/sims/reset-a-sim","className":"visual-card","children":[["$","div",null,{"className":"visual-card-cover","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\">\n  \n  <rect class=\"cover-bg\" width=\"640\" height=\"400\"/>\n  <rect class=\"cover-guide\" x=\"32\" y=\"32\" width=\"576\" height=\"336\"/>\n  <line class=\"cover-guide\" x1=\"96\" y1=\"32\" x2=\"96\" y2=\"368\"/>\n  <line class=\"cover-guide\" x1=\"544\" y1=\"32\" x2=\"544\" y2=\"368\"/>\n  <line class=\"cover-guide\" x1=\"320\" y1=\"32\" x2=\"320\" y2=\"368\"/>\n  <line class=\"cover-guide\" x1=\"32\" y1=\"200\" x2=\"608\" y2=\"200\"/>\n  <line class=\"cover-guide\" x1=\"32\" y1=\"368\" x2=\"608\" y2=\"32\"/>\n  <circle class=\"cover-mark\" cx=\"140\" cy=\"285\" r=\"6.5\"/>\n  <path class=\"cover-line\" d=\"M140 285 H320 A85 85 0 0 0 320 115\"/>\n  <path class=\"cover-hidden\" d=\"M320 115 A85 85 0 0 0 320 285\"/>\n  <line class=\"cover-line\" x1=\"320\" y1=\"285\" x2=\"495\" y2=\"285\"/>\n  <path class=\"cover-mark\" d=\"M501 285 L481 293 L481 277 Z\"/>\n  <circle class=\"cover-mark\" cx=\"320\" cy=\"200\" r=\"5\"/>\n</svg>\n"}}],"$L1b"]}],"$L1c","$L1d"]}],"\n","$L1e","\n","$L1f"]]}]]}],["$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$c"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"","s":["api","llms-full.txt","llms.mdx","llms.txt","og"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(docs)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"1oT Terminal Docs"}],["$","meta","1",{"name":"description","content":"Guides, reference and explanations for managing your SIMs and eSIMs in 1oT Terminal."}],["$","link","2",{"rel":"canonical","href":"https://docs.1ot.com"}],["$","meta","3",{"property":"og:title","content":"1oT Terminal Docs"}],["$","meta","4",{"property":"og:description","content":"Guides, reference and explanations for managing your SIMs and eSIMs in 1oT Terminal."}],["$","meta","5",{"property":"og:url","content":"https://docs.1ot.com"}],["$","meta","6",{"property":"og:image","content":"https://docs.1ot.com/og/docs/image.png"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"1oT Terminal Docs"}],["$","meta","9",{"name":"twitter:description","content":"Guides, reference and explanations for managing your SIMs and eSIMs in 1oT Terminal."}],["$","meta","10",{"name":"twitter:image","content":"https://docs.1ot.com/og/docs/image.png"}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.1nf3dvyllhs0n.svg","sizes":"any","type":"image/svg+xml"}],["$","$L28","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@29","v":null,"s":"$c"}},"a":"$@2a","u":"$@2b","b":"N3Za9OrWztITLsrmg04pp"}
+34:I[97367,["$4","$5","$6","$7"],"OutletBoundary"]
+1b:["$","div",null,{"className":"visual-card-text","children":[["$","h3",null,{"children":"Reset a SIM"}],["$","p",null,{"children":"Make a SIM register on the network again when it is stuck."}]]}]
+1c:["$","$L19",null,{"href":"/account/recover-access-when-your-2fa-code-doesnt-work","className":"visual-card","children":[["$","div",null,{"className":"visual-card-cover","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\">\n  \n  <rect class=\"cover-bg\" width=\"640\" height=\"400\"/>\n  <rect class=\"cover-guide\" x=\"32\" y=\"32\" width=\"576\" height=\"336\"/>\n  <line class=\"cover-guide\" x1=\"96\" y1=\"32\" x2=\"96\" y2=\"368\"/>\n  <line class=\"cover-guide\" x1=\"544\" y1=\"32\" x2=\"544\" y2=\"368\"/>\n  <line class=\"cover-guide\" x1=\"320\" y1=\"32\" x2=\"320\" y2=\"368\"/>\n  <line class=\"cover-guide\" x1=\"32\" y1=\"200\" x2=\"608\" y2=\"200\"/>\n  <line class=\"cover-guide\" x1=\"32\" y1=\"32\" x2=\"608\" y2=\"368\"/>\n  <circle class=\"cover-mark\" cx=\"150\" cy=\"215\" r=\"6.5\"/>\n  <line class=\"cover-line\" x1=\"150\" y1=\"215\" x2=\"300\" y2=\"215\"/>\n  <line class=\"cover-line\" x1=\"300\" y1=\"183\" x2=\"300\" y2=\"247\"/>\n  <circle class=\"cover-line\" cx=\"462\" cy=\"215\" r=\"46\"/>\n  <circle class=\"cover-line\" cx=\"462\" cy=\"206\" r=\"9\"/>\n  <line class=\"cover-line\" x1=\"462\" y1=\"215\" x2=\"462\" y2=\"238\"/>\n  <path class=\"cover-hidden\" d=\"M236 215 C 262 96, 424 78, 458 160\"/>\n  <path class=\"cover-mark\" d=\"M460.3 165.5 L445.2 150.2 L459.9 144 Z\"/>\n</svg>\n"}}],["$","div",null,{"className":"visual-card-text","children":[["$","h3",null,{"children":"Recover access when your 2FA code doesn’t work"}],["$","p",null,{"children":"Get back into Terminal when you can’t sign in."}]]}]]}]
+2c:T40e,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  
+  <rect class="cover-bg" width="640" height="400"/>
+  <rect class="cover-guide" x="32" y="32" width="576" height="336"/>
+  <line class="cover-guide" x1="96" y1="32" x2="96" y2="368"/>
+  <line class="cover-guide" x1="544" y1="32" x2="544" y2="368"/>
+  <line class="cover-guide" x1="320" y1="32" x2="320" y2="368"/>
+  <line class="cover-guide" x1="32" y1="200" x2="608" y2="200"/>
+  <circle class="cover-mark" cx="140" cy="235" r="6.5"/>
+  <line class="cover-line" x1="140" y1="235" x2="250" y2="235"/>
+  <circle class="cover-mark" cx="250" cy="235" r="6.5"/>
+  <line class="cover-line" x1="250" y1="235" x2="364.7" y2="154.7"/>
+  <line class="cover-hidden" x1="250" y1="235" x2="390" y2="235"/>
+  <circle class="cover-mark" cx="390" cy="235" r="6.5"/>
+  <line class="cover-line" x1="390" y1="235" x2="500" y2="235"/>
+  <path class="cover-hidden" d="M389.9 157.4 A160 160 0 0 1 408.8 215.5"/>
+  <path class="cover-mark" d="M409.4 220.5 L400.4 204.4 L414.3 202.7 Z"/>
+</svg>
+1d:["$","$L19",null,{"href":"/sims/change-a-sims-status","className":"visual-card","children":[["$","div",null,{"className":"visual-card-cover","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$2c"}}],["$","div",null,{"className":"visual-card-text","children":[["$","h3",null,{"children":"Change a SIM’s status"}],["$","p",null,{"children":"Move SIMs to Live, Offline or another status."}]]}]]}]
+1e:["$","$L18",null,{"as":"h2","id":"1ot-terminal-basics","children":"1oT Terminal basics"}]
+2d:T4a4,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  
+  <rect class="cover-bg" width="640" height="400"/>
+  <rect class="cover-guide" x="32" y="32" width="576" height="336"/>
+  <line class="cover-guide" x1="96" y1="32" x2="96" y2="368"/>
+  <line class="cover-guide" x1="544" y1="32" x2="544" y2="368"/>
+  <line class="cover-guide" x1="320" y1="32" x2="320" y2="368"/>
+  <line class="cover-guide" x1="32" y1="200" x2="608" y2="200"/>
+  <circle class="cover-mark" cx="320" cy="200" r="7.5"/>
+  <g transform="translate(320 200) rotate(0)"><path class="cover-line" d="M-135 0 A135 48 0 0 0 135 0"/><path class="cover-hidden" d="M135 0 A135 48 0 0 0 -135 0"/><circle class="cover-mark" cx="77.4" cy="39.3" r="6.5"/></g>
+  <g transform="translate(320 200) rotate(60)"><path class="cover-line" d="M-135 0 A135 48 0 0 0 135 0"/><path class="cover-hidden" d="M135 0 A135 48 0 0 0 -135 0"/><circle class="cover-mark" cx="-67.5" cy="41.6" r="6.5"/></g>
+  <g transform="translate(320 200) rotate(120)"><path class="cover-line" d="M-135 0 A135 48 0 0 0 135 0"/><path class="cover-hidden" d="M135 0 A135 48 0 0 0 -135 0"/><circle class="cover-mark" cx="34.9" cy="46.4" r="6.5"/></g>
+</svg>
+2e:T443,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  
+  <rect class="cover-bg" width="640" height="400"/>
+  <rect class="cover-guide" x="32" y="32" width="576" height="336"/>
+  <line class="cover-guide" x1="96" y1="32" x2="96" y2="368"/>
+  <line class="cover-guide" x1="544" y1="32" x2="544" y2="368"/>
+  <line class="cover-guide" x1="320" y1="32" x2="320" y2="368"/>
+  <line class="cover-guide" x1="32" y1="200" x2="608" y2="200"/>
+  <path class="cover-line" d="M158 140 H216 L240 164 V252 Q240 260 232 260 H158 Q150 260 150 252 V148 Q150 140 158 140 Z"/>
+  <rect class="cover-line" x="172" y="196" width="46" height="40" rx="6"/>
+  <line class="cover-line" x1="172" y1="216" x2="218" y2="216"/>
+  <line class="cover-line" x1="195" y1="196" x2="195" y2="236"/>
+  <line class="cover-line" x1="258" y1="200" x2="372" y2="200"/>
+  <path class="cover-mark" d="M378 200 L358 208 L358 192 Z"/>
+  <path class="cover-line" d="M400 122 H506 V278 H400"/>
+  <path class="cover-hidden" d="M410 140 H468 L492 164 V252 Q492 260 484 260 H410 Q402 260 402 252 V148 Q402 140 410 140 Z"/>
+</svg>
+1f:["$","div",null,{"className":"visual-cards not-prose","children":[["$","$L19",null,{"href":"/get-started/start-guide","className":"visual-card","children":[["$","div",null,{"className":"visual-card-cover","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\">\n  \n  <rect class=\"cover-bg\" width=\"640\" height=\"400\"/>\n  <rect class=\"cover-guide\" x=\"32\" y=\"32\" width=\"576\" height=\"336\"/>\n  <line class=\"cover-guide\" x1=\"96\" y1=\"32\" x2=\"96\" y2=\"368\"/>\n  <line class=\"cover-guide\" x1=\"544\" y1=\"32\" x2=\"544\" y2=\"368\"/>\n  <line class=\"cover-guide\" x1=\"320\" y1=\"32\" x2=\"320\" y2=\"368\"/>\n  <line class=\"cover-guide\" x1=\"32\" y1=\"200\" x2=\"608\" y2=\"200\"/>\n  <line class=\"cover-guide\" x1=\"32\" y1=\"368\" x2=\"608\" y2=\"32\"/>\n  <circle class=\"cover-mark\" cx=\"150\" cy=\"290\" r=\"6.5\"/>\n  <path class=\"cover-line\" d=\"M150 290 H220 V245 H290 V200 H360 V155 H430\"/>\n  <path class=\"cover-mark\" d=\"M192 290 L177 297 L177 283 Z\"/>\n  <path class=\"cover-mark\" d=\"M262 245 L247 252 L247 238 Z\"/>\n  <path class=\"cover-mark\" d=\"M332 200 L317 207 L317 193 Z\"/>\n  <path class=\"cover-mark\" d=\"M402 155 L387 162 L387 148 Z\"/>\n  <path class=\"cover-hidden\" d=\"M430 155 V110 H495\"/>\n  <path class=\"cover-mark\" d=\"M501 110 L481 118 L481 102 Z\"/>\n</svg>\n"}}],["$","div",null,{"className":"visual-card-text","children":[["$","h3",null,{"children":"Start guide"}],["$","p",null,{"children":"Go from your first sign-in to SIMs that are online and under control."}]]}]]}],["$","$L19",null,{"href":"/get-started/how-1ot-terminal-works","className":"visual-card","children":[["$","div",null,{"className":"visual-card-cover","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$2d"}}],["$","div",null,{"className":"visual-card-text","children":[["$","h3",null,{"children":"How 1oT Terminal works"}],["$","p",null,{"children":"SIM types, eSIM profiles, statuses, data packages, billing and what to expect."}]]}]]}],["$","$L19",null,{"href":"/get-started/set-up-your-first-sims","className":"visual-card","children":[["$","div",null,{"className":"visual-card-cover","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$2e"}}],"$L2f"]}],"$L30","$L31","$L32","$L33"]}]
+20:["$","script","script-0",{"src":"/_next/static/chunks/2-abclen1ozhv.js","async":true}]
+21:["$","$L34",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
+2b:true
+c:300
+2f:["$","div",null,{"className":"visual-card-text","children":[["$","h3",null,{"children":"Set up your first SIMs"}],["$","p",null,{"children":"Put a SIM in a device and see it connect, step by step."}]]}]
+36:T5a0,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  
+  <rect class="cover-bg" width="640" height="400"/>
+  <rect class="cover-guide" x="32" y="32" width="576" height="336"/>
+  <line class="cover-guide" x1="96" y1="32" x2="96" y2="368"/>
+  <line class="cover-guide" x1="544" y1="32" x2="544" y2="368"/>
+  <line class="cover-guide" x1="320" y1="32" x2="320" y2="368"/>
+  <line class="cover-guide" x1="32" y1="200" x2="608" y2="200"/>
+  <line class="cover-guide" x1="32" y1="32" x2="608" y2="368"/>
+  <circle class="cover-mark" cx="170" cy="140" r="5"/>
+  <line class="cover-line" x1="170" y1="140" x2="250" y2="140"/>
+  <circle class="cover-line" cx="262" cy="140" r="12"/>
+  <line class="cover-hidden" x1="274" y1="140" x2="470" y2="140"/>
+  <line class="cover-line" x1="470" y1="133" x2="470" y2="147"/>
+  <circle class="cover-mark" cx="170" cy="200" r="5"/>
+  <line class="cover-line" x1="170" y1="200" x2="392" y2="200"/>
+  <circle class="cover-line" cx="404" cy="200" r="12"/>
+  <line class="cover-hidden" x1="416" y1="200" x2="470" y2="200"/>
+  <line class="cover-line" x1="470" y1="193" x2="470" y2="207"/>
+  <circle class="cover-mark" cx="170" cy="260" r="5"/>
+  <line class="cover-line" x1="170" y1="260" x2="306" y2="260"/>
+  <circle class="cover-line" cx="318" cy="260" r="12"/>
+  <line class="cover-hidden" x1="330" y1="260" x2="470" y2="260"/>
+  <line class="cover-line" x1="470" y1="253" x2="470" y2="267"/>
+</svg>
+30:["$","$L19",null,{"href":"/get-started/device-settings-for-1ot-sims","className":"visual-card","children":[["$","div",null,{"className":"visual-card-cover","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$36"}}],["$","div",null,{"className":"visual-card-text","children":[["$","h3",null,{"children":"Device settings for 1oT SIMs"}],["$","p",null,{"children":"The APN and other settings your devices need."}]]}]]}]
+37:T59b,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  
+  <rect class="cover-bg" width="640" height="400"/>
+  <rect class="cover-guide" x="32" y="32" width="576" height="336"/>
+  <line class="cover-guide" x1="96" y1="32" x2="96" y2="368"/>
+  <line class="cover-guide" x1="544" y1="32" x2="544" y2="368"/>
+  <line class="cover-guide" x1="320" y1="32" x2="320" y2="368"/>
+  <line class="cover-guide" x1="32" y1="200" x2="608" y2="200"/>
+  <circle class="cover-mark" cx="150" cy="208" r="5.5"/>
+  <circle class="cover-line" cx="150" cy="208" r="16"/>
+  <line class="cover-line" x1="166" y1="208" x2="202" y2="208"/>
+  <circle class="cover-line" cx="218" cy="208" r="16"/>
+  <line class="cover-line" x1="234" y1="208" x2="270" y2="208"/>
+  <circle class="cover-line" cx="286" cy="208" r="16"/>
+  <line class="cover-line" x1="302" y1="208" x2="338" y2="208"/>
+  <circle class="cover-line" cx="354" cy="208" r="16"/>
+  <line class="cover-line" x1="370" y1="208" x2="406" y2="208"/>
+  <circle class="cover-line" cx="422" cy="208" r="16"/>
+  <line class="cover-line" x1="438" y1="208" x2="478" y2="208"/>
+  <circle class="cover-mark" cx="490" cy="208" r="8"/>
+  <path class="cover-hidden" d="M150 192 C 150 104, 354 104, 354 186"/>
+  <path class="cover-mark" d="M354 191 L347 174 L361 174 Z"/>
+  <path class="cover-line" d="M422 224 C 422 266, 354 266, 354 230"/>
+  <path class="cover-mark" d="M354 225 L361 242 L347 242 Z"/>
+</svg>
+31:["$","$L19",null,{"href":"/sims/sim-statuses","className":"visual-card","children":[["$","div",null,{"className":"visual-card-cover","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$37"}}],["$","div",null,{"className":"visual-card-text","children":[["$","h3",null,{"children":"SIM statuses"}],["$","p",null,{"children":"What Test, Live, Offline and the other statuses mean."}]]}]]}]
+38:T615,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  
+  <rect class="cover-bg" width="640" height="400"/>
+  <rect class="cover-guide" x="32" y="32" width="576" height="336"/>
+  <line class="cover-guide" x1="96" y1="32" x2="96" y2="368"/>
+  <line class="cover-guide" x1="544" y1="32" x2="544" y2="368"/>
+  <line class="cover-guide" x1="320" y1="32" x2="320" y2="368"/>
+  <line class="cover-guide" x1="32" y1="200" x2="608" y2="200"/>
+  <line class="cover-line" x1="135" y1="110" x2="300" y2="110"/>
+  <line class="cover-hidden" x1="342" y1="110" x2="430" y2="110"/>
+  <line class="cover-line" x1="135" y1="140" x2="300" y2="140"/>
+  <line class="cover-hidden" x1="342" y1="140" x2="430" y2="140"/>
+  <line class="cover-line" x1="135" y1="170" x2="300" y2="170"/>
+  <line class="cover-hidden" x1="342" y1="170" x2="430" y2="170"/>
+  <line class="cover-line" x1="135" y1="230" x2="300" y2="230"/>
+  <line class="cover-hidden" x1="342" y1="230" x2="430" y2="230"/>
+  <line class="cover-line" x1="135" y1="260" x2="300" y2="260"/>
+  <line class="cover-hidden" x1="342" y1="260" x2="430" y2="260"/>
+  <line class="cover-line" x1="135" y1="290" x2="300" y2="290"/>
+  <line class="cover-hidden" x1="342" y1="290" x2="430" y2="290"/>
+  <line class="cover-line" x1="320" y1="92" x2="320" y2="184"/>
+  <line class="cover-line" x1="320" y1="216" x2="320" y2="308"/>
+  <circle class="cover-mark" cx="135" cy="200" r="6.5"/>
+  <line class="cover-line" x1="135" y1="200" x2="500" y2="200"/>
+  <path class="cover-mark" d="M506 200 L486 208 L486 192 Z"/>
+</svg>
+32:["$","$L19",null,{"href":"/sims/find-and-filter-sims","className":"visual-card","children":[["$","div",null,{"className":"visual-card-cover","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$38"}}],["$","div",null,{"className":"visual-card-text","children":[["$","h3",null,{"children":"Find and filter SIMs"}],["$","p",null,{"children":"Find the SIMs you need in a long list."}]]}]]}]
+39:T4e7,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  
+  <rect class="cover-bg" width="640" height="400"/>
+  <rect class="cover-guide" x="32" y="32" width="576" height="336"/>
+  <line class="cover-guide" x1="96" y1="32" x2="96" y2="368"/>
+  <line class="cover-guide" x1="544" y1="32" x2="544" y2="368"/>
+  <line class="cover-guide" x1="320" y1="32" x2="320" y2="368"/>
+  <line class="cover-guide" x1="32" y1="200" x2="608" y2="200"/>
+  <circle class="cover-line" cx="178" cy="200" r="20"/>
+  <circle class="cover-mark" cx="178" cy="200" r="6.5"/>
+  <circle class="cover-line" cx="458" cy="200" r="44"/>
+  <circle class="cover-line" cx="458" cy="200" r="21"/>
+  <line class="cover-line" x1="472.8" y1="185.2" x2="489.1" y2="168.9"/>
+  <line class="cover-line" x1="443.2" y1="185.2" x2="426.9" y2="168.9"/>
+  <line class="cover-line" x1="443.2" y1="214.8" x2="426.9" y2="231.1"/>
+  <line class="cover-line" x1="478.9" y1="198.2" x2="501.8" y2="196.2"/>
+  <path class="cover-line" d="M190 180 C 244 96, 372 96, 424 160"/>
+  <path class="cover-mark" d="M427.8 164.7 L409 154.2 L421.4 144.1 Z"/>
+  <path class="cover-hidden" d="M424 240 C 372 304, 244 304, 194 222"/>
+  <path class="cover-mark" d="M190.9 216.9 L208.1 229.9 L194.4 238.1 Z"/>
+</svg>
+33:["$","$L19",null,{"href":"/get-started/contact-support","className":"visual-card","children":[["$","div",null,{"className":"visual-card-cover","aria-hidden":"true","dangerouslySetInnerHTML":{"__html":"$39"}}],["$","div",null,{"className":"visual-card-text","children":[["$","h3",null,{"children":"Contact support"}],["$","p",null,{"children":"What to send 1oT support so they can help fast."}]]}]]}]
+35:null
+c:C
+2a:0
+a:"$undefined"
+29:"$undefined"
+22:"$undefined"

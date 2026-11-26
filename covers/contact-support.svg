@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <style>
+    /* Same greys as the docs site (src/app/global.css). Inline in a page, the
+       site's own tokens win, so the cover follows the site's theme switch.
+       Opened as a file, it uses these and follows the system setting. */
+    svg:root {
+      --grey-50: oklch(0.982 0 0);
+      --grey-200: oklch(0.925 0 0);
+      --grey-500: oklch(0.54 0 0);
+      --grey-900: oklch(0.2 0 0);
+    }
+    @media (prefers-color-scheme: dark) {
+      svg:root {
+        --grey-50: oklch(0.18 0 0);
+        --grey-200: oklch(0.255 0 0);
+        --grey-500: oklch(0.64 0 0);
+        --grey-900: oklch(0.97 0 0);
+      }
+    }
+    .cover-bg { fill: var(--grey-50); }
+    .cover-guide { fill: none; stroke: var(--grey-200); stroke-width: 1; }
+    .cover-line { fill: none; stroke: var(--grey-900); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .cover-hidden { fill: none; stroke: var(--grey-500); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 6 7; }
+    .cover-mark { fill: var(--grey-900); }
+  </style>
+  <rect class="cover-bg" width="640" height="400"/>
+  <rect class="cover-guide" x="32" y="32" width="576" height="336"/>
+  <line class="cover-guide" x1="96" y1="32" x2="96" y2="368"/>
+  <line class="cover-guide" x1="544" y1="32" x2="544" y2="368"/>
+  <line class="cover-guide" x1="320" y1="32" x2="320" y2="368"/>
+  <line class="cover-guide" x1="32" y1="200" x2="608" y2="200"/>
+  <circle class="cover-line" cx="178" cy="200" r="20"/>
+  <circle class="cover-mark" cx="178" cy="200" r="6.5"/>
+  <circle class="cover-line" cx="458" cy="200" r="44"/>
+  <circle class="cover-line" cx="458" cy="200" r="21"/>
+  <line class="cover-line" x1="472.8" y1="185.2" x2="489.1" y2="168.9"/>
+  <line class="cover-line" x1="443.2" y1="185.2" x2="426.9" y2="168.9"/>
+  <line class="cover-line" x1="443.2" y1="214.8" x2="426.9" y2="231.1"/>
+  <line class="cover-line" x1="478.9" y1="198.2" x2="501.8" y2="196.2"/>
+  <path class="cover-line" d="M190 180 C 244 96, 372 96, 424 160"/>
+  <path class="cover-mark" d="M427.8 164.7 L409 154.2 L421.4 144.1 Z"/>
+  <path class="cover-hidden" d="M424 240 C 372 304, 244 304, 194 222"/>
+  <path class="cover-mark" d="M190.9 216.9 L208.1 229.9 L194.4 238.1 Z"/>
+</svg>

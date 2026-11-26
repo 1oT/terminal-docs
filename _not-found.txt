@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1za2-c-8wsgym.js"
+3:"/_next/static/chunks/1o_zpznsbgtrk.js"
+4:"/_next/static/chunks/039b2uykstso8.js"
+5:"/_next/static/chunks/3we6lad2gxc47.js"
+6:I[67028,["$2","$3","$4","$5"],"Provider"]
+7:I[39756,["$2","$3","$4","$5"],"default"]
+8:I[37457,["$2","$3","$4","$5"],"default"]
+9:I[22016,["$2","$3","$4","$5"],""]
+d:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2","$3","$4","$5"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2","$3","$4","$5"],"$13"]
+16:I[68027,["$2","$3","$4","$5"],"default",1]
+:HL["/_next/static/chunks/3--x2nlgzhevf.css","style"]
+b:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto max-w-xl p-8","children":[["$","h1",null,{"className":"text-2xl font-semibold","children":"Guide not found"}],["$","p",null,{"className":"my-4","children":"This guide may have moved or may not be published yet."}],["$","$L9",null,{"className":"underline","href":"/","children":"Browse the documentation"}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","_not-found"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3--x2nlgzhevf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1za2-c-8wsgym.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1o_zpznsbgtrk.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/039b2uykstso8.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3we6lad2gxc47.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"OU16Qa_className","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-dvh","children":["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"mx-auto max-w-xl p-8","children":[["$","h1",null,{"className":"text-2xl font-semibold","children":"Guide not found"}],["$","p",null,{"className":"my-4","children":"This guide may have moved or may not be published yet."}],["$","$L9",null,{"className":"underline","href":"/","children":"Browse the documentation"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3--x2nlgzhevf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"N3Za9OrWztITLsrmg04pp"}
+b:C
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}]]
+17:I[27201,["$2","$3","$4","$5"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"1oT Terminal Docs"}],["$","link","1",{"rel":"icon","href":"/icon.svg?icon.1nf3dvyllhs0n.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","2",{}]]

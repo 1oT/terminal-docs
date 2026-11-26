@@ -1,0 +1,52 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1za2-c-8wsgym.js"
+5:"/_next/static/chunks/1o_zpznsbgtrk.js"
+6:"/_next/static/chunks/039b2uykstso8.js"
+7:"/_next/static/chunks/3we6lad2gxc47.js"
+8:I[39756,["$4","$5","$6","$7"],"default"]
+9:I[37457,["$4","$5","$6","$7"],"default"]
+e:"/_next/static/chunks/0y0xgbp7od8j4.js"
+f:"/_next/static/chunks/29flllvhf3uoj.js"
+10:"/_next/static/chunks/1ya73avsaic1g.js"
+11:"/_next/static/chunks/2-abclen1ozhv.js"
+12:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsPage"]
+13:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsTitle"]
+14:"MarkdownCopyButton"
+15:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"$14"]
+16:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsBody"]
+17:I[94157,["$4","$5","$6","$7","$e","$f","$10","$11"],"Heading"]
+25:"ViewportBoundary"
+26:I[97367,["$4","$5","$6","$7"],"$25"]
+27:"MetadataBoundary"
+28:I[97367,["$4","$5","$6","$7"],"$27"]
+29:"$Sreact.suspense"
+2a:I[27201,["$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L12",null,{"toc":[{"depth":2,"url":"#how-usage-reaches-terminal","title":"How usage reaches Terminal"},{"depth":2,"url":"#what-this-looks-like-in-practice","title":"What this looks like in practice"},{"depth":2,"url":"#the-screens-cover-different-periods","title":"The screens cover different periods"},{"depth":2,"url":"#time-zones","title":"Time zones"},{"depth":2,"url":"#rounding-and-units","title":"Rounding and units"},{"depth":2,"url":"#which-number-to-trust","title":"Which number to trust"},{"depth":2,"url":"#related","title":"Related"}],"breadcrumb":{"className":"md:hidden"},"tableOfContent":{"single":true},"footer":{"enabled":false},"children":[["$","$L13",null,{"children":"Why usage numbers differ between screens"}],"$undefined",["$","div",null,{"className":"flex flex-row gap-2 items-center md:hidden","children":["$","$L15",null,{"markdownUrl":"/llms.mdx/docs/learn/why-usage-numbers-differ-between-screens/content.md","className":"min-h-11 docs-copy-mobile","children":"Copy page"}]}],["$","$L16",null,{"children":["$undefined",[["$","p",null,{"children":"The same SIM can show a slightly different data total on different screens. Usually the screens cover different periods, or one has received newer usage reports than another. The invoice is the final figure."}],"\n","\n",["$","$L17",null,{"as":"h2","id":"how-usage-reaches-terminal","children":"How usage reaches Terminal"}],"\n",["$","p",null,{"children":"Terminal doesn’t measure your devices’ data itself. The telecom behind your SIM reports it to 1oT, in one of two ways:"}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"RADIUS accounting messages."}]," The telecom sends 1oT a message when a data session starts, updates while it runs, and a message when it ends. Terminal shows this usage close to real time, usually within minutes."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Usage records, also called CDRs (call detail records)."}]," The telecom sends one record per session, in batches. A session’s usage appears only after the session ends and the next batch arrives. With one of 1oT’s telecoms, batches come about every 12 hours."]}],"\n"]}],"\n",["$","p",null,{"children":"Which way applies depends on the telecom your SIM uses, not on the country or network it connects to. More and more of 1oT’s telecoms report through RADIUS. "}],"\n",["$","$L17",null,{"as":"h2","id":"what-this-looks-like-in-practice","children":"What this looks like in practice"}],"\n",["$","p",null,{"children":"These are situations 1oT support sees often:"}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"A device works, but Terminal shows no usage."}]," The SIM is connecting and sending data, but its usage records haven’t arrived yet. They show up when the telecom delivers them. If usage stays at zero for more than a day while the device works, contact support."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"A long session shows nothing until it ends."}]," A device that keeps one data session open for hours shows that session only once it closes. Until then, its usage is missing from the totals. For some telecoms, the ",["$","strong",null,{"children":"Session log"}]," on the SIM’s page also shows a session that’s still running. "]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"A SIM goes over its data limit."}]," Terminal puts a SIM Offline when the reported usage crosses the limit. If the usage arrives late, the SIM can use more than the limit before Terminal stops it."]}],"\n"]}],"\n",["$","p",null,{"children":"A screen that loaded earlier, or that refreshes less often, can show less than one that loaded later."}],"\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21"]]}]]}],["$L22"],"$L23"]}],"p":"$@24","v":null,"s":"$c"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"learn/why-usage-numbers-differ-between-screens","s":["api","llms-full.txt","llms.mdx","llms.txt","og"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(docs)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$29",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Why usage numbers differ between screens – 1oT Terminal Docs"}],["$","meta","1",{"name":"description","content":"Why a SIM’s data use can show slightly different totals on the Dashboard, the SIMs list, Analytics and the invoice."}],["$","link","2",{"rel":"canonical","href":"https://docs.1ot.com/learn/why-usage-numbers-differ-between-screens"}],["$","meta","3",{"property":"og:title","content":"Why usage numbers differ between screens"}],["$","meta","4",{"property":"og:description","content":"Why a SIM’s data use can show slightly different totals on the Dashboard, the SIMs list, Analytics and the invoice."}],["$","meta","5",{"property":"og:url","content":"https://docs.1ot.com/learn/why-usage-numbers-differ-between-screens"}],["$","meta","6",{"property":"og:image","content":"https://docs.1ot.com/og/docs/learn/why-usage-numbers-differ-between-screens/image.png"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"Why usage numbers differ between screens"}],["$","meta","9",{"name":"twitter:description","content":"Why a SIM’s data use can show slightly different totals on the Dashboard, the SIMs list, Analytics and the invoice."}],["$","meta","10",{"name":"twitter:image","content":"https://docs.1ot.com/og/docs/learn/why-usage-numbers-differ-between-screens/image.png"}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.1nf3dvyllhs0n.svg","sizes":"any","type":"image/svg+xml"}],["$","$L2a","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@2b","v":null,"s":"$c"}},"a":"$@2c","u":"$@2d","b":"N3Za9OrWztITLsrmg04pp"}
+2e:I[47873,["$4","$5","$6","$7","$e","$f","$10","$11"],"default"]
+2f:I[97367,["$4","$5","$6","$7"],"OutletBoundary"]
+18:["$","$L17",null,{"as":"h2","id":"the-screens-cover-different-periods","children":"The screens cover different periods"}]
+19:["$","p",null,{"children":["The SIMs list and the invoice count from the first day of the month. The Dashboard’s ",["$","strong",null,{"children":"Total consumption"}]," can show the last 7 or 30 days. Analytics shows the period you choose. A session that runs across midnight or the end of the month may be split between two days or months."]}]
+1a:["$","$L17",null,{"as":"h2","id":"time-zones","children":"Time zones"}]
+1b:["$","p",null,{"children":"Terminal may group sessions by day in a different time zone from yours. A session late in the evening can then count towards the next day. "}]
+1c:["$","$L17",null,{"as":"h2","id":"rounding-and-units","children":"Rounding and units"}]
+1d:["$","p",null,{"children":"Small screens round to MB or GB. Detailed tables show kB. Adding rounded numbers gives a slightly different total from the exact one."}]
+1e:["$","$L17",null,{"as":"h2","id":"which-number-to-trust","children":"Which number to trust"}]
+1f:["$","p",null,{"children":["For money, trust the invoice. It uses all the records for the month after they have arrived. For checking a device right now, use the SIM’s ",["$","strong",null,{"children":"Network sessions"}],", which list each session as it was recorded."]}]
+20:["$","$L17",null,{"as":"h2","id":"related","children":"Related"}]
+21:["$","ul",null,{"children":["\n",["$","li",null,{"children":["$","$L2e",null,{"href":"/sims/check-a-sims-usage-and-sessions","children":"Check a SIM’s usage and sessions"}]}],"\n",["$","li",null,{"children":["$","$L2e",null,{"href":"/automate/analyse-usage-and-costs","children":"Analyse usage and costs"}]}],"\n",["$","li",null,{"children":["$","$L2e",null,{"href":"/learn/how-your-monthly-invoice-is-built","children":"How your monthly invoice is built"}]}],"\n"]}]
+22:["$","script","script-0",{"src":"/_next/static/chunks/2-abclen1ozhv.js","async":true}]
+23:["$","$L2f",null,{"children":["$","$29",null,{"name":"Next.MetadataOutlet","children":"$@30"}]}]
+2d:true
+c:300
+30:null
+c:C
+2c:0
+a:"$undefined"
+2b:"$undefined"
+24:"$undefined"

@@ -1,0 +1,48 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1za2-c-8wsgym.js"
+5:"/_next/static/chunks/1o_zpznsbgtrk.js"
+6:"/_next/static/chunks/039b2uykstso8.js"
+7:"/_next/static/chunks/3we6lad2gxc47.js"
+8:I[39756,["$4","$5","$6","$7"],"default"]
+9:I[37457,["$4","$5","$6","$7"],"default"]
+e:"/_next/static/chunks/0y0xgbp7od8j4.js"
+f:"/_next/static/chunks/29flllvhf3uoj.js"
+10:"/_next/static/chunks/1ya73avsaic1g.js"
+11:"/_next/static/chunks/2-abclen1ozhv.js"
+12:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsPage"]
+13:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsTitle"]
+14:"MarkdownCopyButton"
+15:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"$14"]
+16:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsBody"]
+17:I[94157,["$4","$5","$6","$7","$e","$f","$10","$11"],"Heading"]
+18:I[47873,["$4","$5","$6","$7","$e","$f","$10","$11"],"default"]
+22:"ViewportBoundary"
+23:I[97367,["$4","$5","$6","$7"],"$22"]
+24:"MetadataBoundary"
+25:I[97367,["$4","$5","$6","$7"],"$24"]
+26:"$Sreact.suspense"
+27:I[27201,["$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L12",null,{"toc":[{"depth":2,"url":"#m2m-esims-sgp02","title":"M2M eSIMs (SGP.02)"},{"depth":2,"url":"#consumer-esims-sgp22","title":"Consumer eSIMs (SGP.22)"},{"depth":2,"url":"#iot-esims-sgp32","title":"IoT eSIMs (SGP.32)"},{"depth":2,"url":"#why-you-cant-mix-them","title":"Why you can’t mix them"},{"depth":2,"url":"#related","title":"Related"}],"breadcrumb":{"className":"md:hidden"},"tableOfContent":{"single":true},"footer":{"enabled":false},"children":[["$","$L13",null,{"children":"eSIM types: M2M, Consumer and IoT"}],"$undefined",["$","div",null,{"className":"flex flex-row gap-2 items-center md:hidden","children":["$","$L15",null,{"markdownUrl":"/llms.mdx/docs/esim/esim-types-m2m-consumer-and-iot/content.md","className":"min-h-11 docs-copy-mobile","children":"Copy page"}]}],["$","$L16",null,{"children":["$undefined",[["$","p",null,{"children":"There are three eSIM standards, and 1oT offers all three. They differ in who starts a change of eSIM profile and how it reaches the device. M2M (SGP.02) eSIMs are managed from Terminal. Consumer (SGP.22) eSIMs install profiles with an activation code on the device. IoT (SGP.32) eSIMs are managed from Terminal, and the device picks up changes when it checks in."}],"\n",["$","div",null,{"className":"relative overflow-auto prose-no-margin my-6","tabIndex":0,"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"Type"}],["$","th",null,{"children":"Standard"}],["$","th",null,{"children":"How a new eSIM profile reaches it"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":"M2M"}],["$","td",null,{"children":"SGP.02"}],["$","td",null,{"children":"Terminal sends the change to the eSIM."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"Consumer"}],["$","td",null,{"children":"SGP.22"}],["$","td",null,{"children":"The device downloads it with an activation code."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"IoT"}],["$","td",null,{"children":"SGP.32"}],["$","td",null,{"children":"The eSIM picks it up when it next checks for changes."}]]}]]}]]}]}],"\n",["$","p",null,{"children":["To check which type a SIM is, go to ",["$","strong",null,{"children":"SIMs"}],", select its ICCID and find ",["$","strong",null,{"children":"SIM type"}]," under ",["$","strong",null,{"children":"SIM info"}],"."]}],"\n","\n",["$","$L17",null,{"as":"h2","id":"m2m-esims-sgp02","children":"M2M eSIMs (SGP.02)"}],"\n",["$","p",null,{"children":"The oldest standard, built for machines with no screen or user. Terminal sends each change to the eSIM over the network, and the eSIM carries it out. The device needs an active data connection and Bearer Independent Protocol (BIP) support for this. Each M2M eSIM comes with a Default Telecom profile that stays on it for good, so the device can always connect."}],"\n",["$","p",null,{"children":"M2M eSIMs suit devices you’ve already deployed in large numbers and manage only from Terminal."}],"\n",["$","$L17",null,{"as":"h2","id":"consumer-esims-sgp22","children":"Consumer eSIMs (SGP.22)"}],"\n",["$","p",null,{"children":["The standard used in phones and tablets. The device downloads a profile itself when it gets an activation code, for example from a QR code. Terminal gives you the activation code for each profile. It can’t push a change to the device on its own. See ",["$","$L18",null,{"href":"/esim/download-an-sgp22-esim-profile-with-an-activation-code","children":"Download an SGP.22 eSIM profile with an activation code"}],"."]}],"\n",["$","p",null,{"children":"Consumer eSIMs suit devices with a screen or an app that can take an activation code."}],"\n",["$","$L17",null,{"as":"h2","id":"iot-esims-sgp32","children":"IoT eSIMs (SGP.32)"}],"\n",["$","p",null,{"children":["The newest standard, made for IoT devices. Like M2M, you manage profiles from Terminal, without touching the device. Unlike M2M, the eSIM checks in at regular times, every hour by default, and picks up any change waiting for it. You set how often in Terminal. It checks only while the device is connected. IoT eSIMs don’t need BIP or SMS. See ","$L19","."]}],"\n","$L1a","\n","$L1b","\n","$L1c","\n","\n","$L1d","\n","$L1e"]]}]]}],["$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$c"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"esim/esim-types-m2m-consumer-and-iot","s":["api","llms-full.txt","llms.mdx","llms.txt","og"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(docs)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"eSIM types: M2M, Consumer and IoT – 1oT Terminal Docs"}],["$","meta","1",{"name":"description","content":"The three kinds of eSIM 1oT offers, how each one gets new eSIM profiles, and which suits your devices."}],["$","link","2",{"rel":"canonical","href":"https://docs.1ot.com/esim/esim-types-m2m-consumer-and-iot"}],["$","meta","3",{"property":"og:title","content":"eSIM types: M2M, Consumer and IoT"}],["$","meta","4",{"property":"og:description","content":"The three kinds of eSIM 1oT offers, how each one gets new eSIM profiles, and which suits your devices."}],["$","meta","5",{"property":"og:url","content":"https://docs.1ot.com/esim/esim-types-m2m-consumer-and-iot"}],["$","meta","6",{"property":"og:image","content":"https://docs.1ot.com/og/docs/esim/esim-types-m2m-consumer-and-iot/image.png"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"eSIM types: M2M, Consumer and IoT"}],["$","meta","9",{"name":"twitter:description","content":"The three kinds of eSIM 1oT offers, how each one gets new eSIM profiles, and which suits your devices."}],["$","meta","10",{"name":"twitter:image","content":"https://docs.1ot.com/og/docs/esim/esim-types-m2m-consumer-and-iot/image.png"}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.1nf3dvyllhs0n.svg","sizes":"any","type":"image/svg+xml"}],["$","$L27","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@28","v":null,"s":"$c"}},"a":"$@29","u":"$@2a","b":"N3Za9OrWztITLsrmg04pp"}
+2b:I[97367,["$4","$5","$6","$7"],"OutletBoundary"]
+19:["$","$L18",null,{"href":"/esim/how-sgp32-esims-work","children":"How SGP.32 eSIMs work"}]
+1a:["$","p",null,{"children":"IoT eSIMs suit new device designs."}]
+1b:["$","$L17",null,{"as":"h2","id":"why-you-cant-mix-them","children":"Why you can’t mix them"}]
+1c:["$","p",null,{"children":"Because each type gets changes in a different way, Terminal can’t run one eSIM transaction on M2M and IoT eSIMs together. Select one type at a time."}]
+1d:["$","$L17",null,{"as":"h2","id":"related","children":"Related"}]
+1e:["$","ul",null,{"children":["\n",["$","li",null,{"children":["$","$L18",null,{"href":"/esim/how-esim-transactions-work","children":"How eSIM transactions work"}]}],"\n",["$","li",null,{"children":["$","$L18",null,{"href":"/esim/enable-an-esim-profile","children":"Enable an eSIM profile"}]}],"\n",["$","li",null,{"children":["$","$L18",null,{"href":"/esim/how-sgp32-esims-work","children":"How SGP.32 eSIMs work"}]}],"\n"]}]
+1f:["$","script","script-0",{"src":"/_next/static/chunks/2-abclen1ozhv.js","async":true}]
+20:["$","$L2b",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
+2a:true
+c:300
+2c:null
+c:C
+29:0
+a:"$undefined"
+28:"$undefined"
+21:"$undefined"

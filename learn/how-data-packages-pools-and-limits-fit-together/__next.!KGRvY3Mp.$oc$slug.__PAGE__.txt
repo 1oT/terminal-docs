@@ -1,0 +1,61 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1za2-c-8wsgym.js"
+5:"/_next/static/chunks/1o_zpznsbgtrk.js"
+6:"/_next/static/chunks/039b2uykstso8.js"
+7:"/_next/static/chunks/3we6lad2gxc47.js"
+8:I[39756,["$4","$5","$6","$7"],"default"]
+9:I[37457,["$4","$5","$6","$7"],"default"]
+e:"/_next/static/chunks/0y0xgbp7od8j4.js"
+f:"/_next/static/chunks/29flllvhf3uoj.js"
+10:"/_next/static/chunks/1ya73avsaic1g.js"
+11:"/_next/static/chunks/2-abclen1ozhv.js"
+12:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsPage"]
+13:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsTitle"]
+14:"MarkdownCopyButton"
+15:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"$14"]
+16:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsBody"]
+17:I[94157,["$4","$5","$6","$7","$e","$f","$10","$11"],"Heading"]
+18:I[47873,["$4","$5","$6","$7","$e","$f","$10","$11"],"default"]
+20:"ViewportBoundary"
+21:I[97367,["$4","$5","$6","$7"],"$20"]
+22:"MetadataBoundary"
+23:I[97367,["$4","$5","$6","$7"],"$22"]
+24:"$Sreact.suspense"
+25:I[27201,["$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L12",null,{"toc":[{"depth":2,"url":"#the-data-package-sets-the-price","title":"The data package sets the price"},{"depth":2,"url":"#a-pool-shares-data-between-sims","title":"A pool shares data between SIMs"},{"depth":2,"url":"#a-data-limit-protects-you-from-one-sim-running-away","title":"A data limit protects you from one SIM running away"},{"depth":2,"url":"#how-they-work-together","title":"How they work together"},{"depth":2,"url":"#related","title":"Related"}],"breadcrumb":{"className":"md:hidden"},"tableOfContent":{"single":true},"footer":{"enabled":false},"children":[["$","$L13",null,{"children":"How data packages, pools and limits fit together"}],"$undefined",["$","div",null,{"className":"flex flex-row gap-2 items-center md:hidden","children":["$","$L15",null,{"markdownUrl":"/llms.mdx/docs/learn/how-data-packages-pools-and-limits-fit-together/content.md","className":"min-h-11 docs-copy-mobile","children":"Copy page"}]}],["$","$L16",null,{"children":["$undefined",[["$","p",null,{"children":"Three things decide how much data a SIM uses and what you pay for it: its data package, the pool it may share with other SIMs, and its own data limit. The data package sets the price. A pool shares included data between SIMs. A data limit caps one SIM, whatever its package allows."}],"\n",["$","$L17",null,{"as":"h2","id":"the-data-package-sets-the-price","children":"The data package sets the price"}],"\n",["$","p",null,{"children":"Every SIM belongs to one data package. The package decides the monthly fee for each SIM status, the price of data and SMS in each country, and which countries and networks the SIM can use. Your account manager sets up your packages. You choose which SIMs go on which package."}],"\n",["$","p",null,{"children":["The package type decides how data is charged. Some charge for every MB, some include a set amount per SIM, and some commit you to a monthly amount in return for a lower price. See ",["$","$L18",null,{"href":"/data-packages/data-package-types","children":"Data package types"}],"."]}],"\n",["$","$L17",null,{"as":"h2","id":"a-pool-shares-data-between-sims","children":"A pool shares data between SIMs"}],"\n",["$","p",null,{"children":"On a pooled package, the data included for each SIM goes into one shared pool. A device that uses little leaves room for one that uses a lot. You pay extra only when the whole pool runs out, not when one SIM goes over its share."}],"\n",["$","p",null,{"children":["The pool’s size follows the number of SIMs on the package. Terminal shows how much of the pool you’ve used, and how many days are left in the month, under ",["$","strong",null,{"children":"Pooled packages consumption"}]," on the ",["$","strong",null,{"children":"Data packages"}]," page. "]}],"\n",["$","$L17",null,{"as":"h2","id":"a-data-limit-protects-you-from-one-sim-running-away","children":"A data limit protects you from one SIM running away"}],"\n",["$","p",null,{"children":["A data limit is a cap you set on one SIM for each month. It doesn’t change the price. It stops the SIM before a fault, such as a device stuck in an update loop, runs up a large bill. When the SIM reaches its limit, Terminal puts it Offline until the next month. See ",["$","$L18",null,{"href":"/sims/set-data-and-sms-limits","children":"Set data and SMS limits"}],"."]}],"\n",["$","p",null,{"children":"A limit works the same on every package type. On a pooled package, a limit stops one SIM from using up the pool that other SIMs depend on."}],"\n",["$","$L17",null,{"as":"h2","id":"how-they-work-together","children":"How they work together"}],"\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c"]]}]]}],["$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$c"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"learn/how-data-packages-pools-and-limits-fit-together","s":["api","llms-full.txt","llms.mdx","llms.txt","og"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(docs)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"How data packages, pools and limits fit together – 1oT Terminal Docs"}],["$","meta","1",{"name":"description","content":"How a SIM’s data package, a shared data pool and the SIM’s own data limit each control what a SIM can use and what it costs."}],["$","link","2",{"rel":"canonical","href":"https://docs.1ot.com/learn/how-data-packages-pools-and-limits-fit-together"}],["$","meta","3",{"property":"og:title","content":"How data packages, pools and limits fit together"}],["$","meta","4",{"property":"og:description","content":"How a SIM’s data package, a shared data pool and the SIM’s own data limit each control what a SIM can use and what it costs."}],["$","meta","5",{"property":"og:url","content":"https://docs.1ot.com/learn/how-data-packages-pools-and-limits-fit-together"}],["$","meta","6",{"property":"og:image","content":"https://docs.1ot.com/og/docs/learn/how-data-packages-pools-and-limits-fit-together/image.png"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"How data packages, pools and limits fit together"}],["$","meta","9",{"name":"twitter:description","content":"How a SIM’s data package, a shared data pool and the SIM’s own data limit each control what a SIM can use and what it costs."}],["$","meta","10",{"name":"twitter:image","content":"https://docs.1ot.com/og/docs/learn/how-data-packages-pools-and-limits-fit-together/image.png"}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.1nf3dvyllhs0n.svg","sizes":"any","type":"image/svg+xml"}],["$","$L25","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@26","v":null,"s":"$c"}},"a":"$@27","u":"$@28","b":"N3Za9OrWztITLsrmg04pp"}
+2a:I[97367,["$4","$5","$6","$7"],"OutletBoundary"]
+19:["$","p",null,{"children":"Think of it from one SIM’s point of view. Each session, Terminal checks the SIM’s data limit first: if the SIM is at its limit, it can’t use data. If it can, the data counts towards the pool or the package’s allowance. Anything above what the package includes is charged at the package’s price for that country."}]
+29:T920,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 530"><defs><marker id="dg-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-head" d="M0 0L10 5L0 10z"/></marker><marker id="dg-d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-head-auto" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect class="d-group" x="65" y="20" rx="25"/><text class="d-b" x="230" y="51" text-anchor="middle">A SIM starts a data session</text>
+<rect class="d-node d-decision" x="65" y="110" rx="8"/><text class="d-b" x="230" y="146" text-anchor="middle">1. Is the SIM at its data limit?</text>
+<rect class="d-group" x="65" y="230" rx="8"/><text class="d-l" x="230" y="257" text-anchor="middle">2. Count the data against the pool</text><text class="d-l" x="230" y="277" text-anchor="middle">or the package allowance</text>
+<rect class="d-node d-decision" x="65" y="350" rx="8"/><text class="d-b" x="230" y="378" text-anchor="middle">3. Is the data above what</text><text class="d-b" x="230" y="400" text-anchor="middle">the package includes?</text>
+<rect class="d-group" x="65" y="450" rx="8"/><text class="d-l" x="230" y="477" text-anchor="middle">The part above is charged at the</text><text class="d-l" x="230" y="497" text-anchor="middle">package's price for that country</text>
+<rect class="d-group" x="500" y="100" rx="8"/><text class="d-l" x="520" y="130">The SIM can't use data.</text><text class="d-l" x="520" y="150">Terminal puts it Offline until</text><text class="d-l" x="520" y="170">the next month.</text>
+<rect class="d-group" x="500" y="350" rx="8"/><text class="d-l" x="520" y="385">Nothing extra to pay.</text>
+<path class="d-you" d="M230 70V108" marker-end="url(#dg-a)"/>
+<path class="d-you" d="M395 140H498" marker-end="url(#dg-a)"/><text class="d-b" x="447" y="130" text-anchor="middle">Yes</text>
+<path class="d-you" d="M230 170V228" marker-end="url(#dg-a)"/><text class="d-b" x="244" y="205">No</text>
+<path class="d-you" d="M230 290V348" marker-end="url(#dg-a)"/>
+<path class="d-you" d="M395 380H498" marker-end="url(#dg-a)"/><text class="d-b" x="447" y="370" text-anchor="middle">No</text>
+<path class="d-you" d="M230 410V448" marker-end="url(#dg-a)"/><text class="d-b" x="244" y="436">Yes</text>
+</svg>
+1a:["$","div",null,{"className":"diagram not-prose","role":"img","aria-label":"Flow chart: check the data limit, count the data against the pool or allowance, then charge only what is above it","style":{"maxWidth":"800px"},"dangerouslySetInnerHTML":{"__html":"$29"}}]
+1b:["$","$L17",null,{"as":"h2","id":"related","children":"Related"}]
+1c:["$","ul",null,{"children":["\n",["$","li",null,{"children":["$","$L18",null,{"href":"/data-packages/data-package-types","children":"Data package types"}]}],"\n",["$","li",null,{"children":["$","$L18",null,{"href":"/sims/set-data-and-sms-limits","children":"Set data and SMS limits"}]}],"\n",["$","li",null,{"children":["$","$L18",null,{"href":"/data-packages/change-a-sims-data-package","children":"Change a SIM’s data package"}]}],"\n",["$","li",null,{"children":["$","$L18",null,{"href":"/learn/how-your-monthly-invoice-is-built","children":"How your monthly invoice is built"}]}],"\n"]}]
+1d:["$","script","script-0",{"src":"/_next/static/chunks/2-abclen1ozhv.js","async":true}]
+1e:["$","$L2a",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
+28:true
+c:300
+2b:null
+c:C
+27:0
+a:"$undefined"
+26:"$undefined"
+1f:"$undefined"

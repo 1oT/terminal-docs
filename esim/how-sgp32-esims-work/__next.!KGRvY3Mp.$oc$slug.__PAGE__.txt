@@ -1,0 +1,45 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1za2-c-8wsgym.js"
+5:"/_next/static/chunks/1o_zpznsbgtrk.js"
+6:"/_next/static/chunks/039b2uykstso8.js"
+7:"/_next/static/chunks/3we6lad2gxc47.js"
+8:I[39756,["$4","$5","$6","$7"],"default"]
+9:I[37457,["$4","$5","$6","$7"],"default"]
+e:"/_next/static/chunks/0y0xgbp7od8j4.js"
+f:"/_next/static/chunks/29flllvhf3uoj.js"
+10:"/_next/static/chunks/1ya73avsaic1g.js"
+11:"/_next/static/chunks/2-abclen1ozhv.js"
+12:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsPage"]
+13:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsTitle"]
+14:"MarkdownCopyButton"
+15:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"$14"]
+16:I[98330,["$4","$5","$6","$7","$e","$f","$10","$11"],"DocsBody"]
+17:I[47873,["$4","$5","$6","$7","$e","$f","$10","$11"],"default"]
+18:I[94157,["$4","$5","$6","$7","$e","$f","$10","$11"],"Heading"]
+1f:"ViewportBoundary"
+20:I[97367,["$4","$5","$6","$7"],"$1f"]
+21:"MetadataBoundary"
+22:I[97367,["$4","$5","$6","$7"],"$21"]
+23:"$Sreact.suspense"
+24:I[27201,["$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L12",null,{"toc":[{"depth":2,"url":"#the-esim-asks-for-changes","title":"The eSIM asks for changes"},{"depth":2,"url":"#why-the-device-has-to-be-connected","title":"Why the device has to be connected"},{"depth":2,"url":"#if-the-new-esim-profile-cant-connect","title":"If the new eSIM profile can’t connect"},{"depth":2,"url":"#how-this-differs-from-sgp02","title":"How this differs from SGP.02"},{"depth":2,"url":"#related","title":"Related"}],"breadcrumb":{"className":"md:hidden"},"tableOfContent":{"single":true},"footer":{"enabled":false},"children":[["$","$L13",null,{"children":"How SGP.32 eSIMs work"}],"$undefined",["$","div",null,{"className":"flex flex-row gap-2 items-center md:hidden","children":["$","$L15",null,{"markdownUrl":"/llms.mdx/docs/esim/how-sgp32-esims-work/content.md","className":"min-h-11 docs-copy-mobile","children":"Copy page"}]}],["$","$L16",null,{"children":["$undefined",[["$","p",null,{"children":"How does a change you make in Terminal reach an SGP.32 eSIM? Terminal doesn’t push it to the device. The change waits until the eSIM checks for it."}],"\n",["$","p",null,{"children":["For the parts of the standard behind this, read ",["$","$L17",null,{"href":"https://www.1ot.com/blog/sgp32-explained-iot-esim-architecture","children":"SGP.32 explained: IoT eSIM architecture and how it works"}]," on the 1oT blog."]}],"\n",["$","$L18",null,{"as":"h2","id":"the-esim-asks-for-changes","children":"The eSIM asks for changes"}],"\n",["$","p",null,{"children":"SGP.32 is the eSIM standard made for Internet of Things (IoT) devices, which often have no screen or user. When you download, enable or delete an eSIM profile, the change waits on 1oT’s eSIM platform. When the eSIM’s timer runs out, the eSIM asks whether anything is waiting. It then carries out the change and reports the result."}],"\n",["$","p",null,{"children":["This timer is the polling interval. It’s 1 hour unless it was changed. Until the eSIM collects a change, the transaction shows ",["$","strong",null,{"children":"Pending"}],"."]}],"\n",["$","$L18",null,{"as":"h2","id":"why-the-device-has-to-be-connected","children":"Why the device has to be connected"}],"\n",["$","p",null,{"children":"The eSIM can only ask while the device is connected. A device that’s off, out of coverage or without a data connection gets nothing until it’s connected again. A device that sleeps for long periods gets changes later than the polling interval suggests."}],"\n",["$","p",null,{"children":"A shorter interval brings changes sooner but uses more data. Pick it by how quickly you need a change to arrive."}],"\n",["$","$L18",null,{"as":"h2","id":"if-the-new-esim-profile-cant-connect","children":"If the new eSIM profile can’t connect"}],"\n",["$","p",null,{"children":"Enabling an eSIM profile changes how the device connects. If the eSIM can’t connect on the new one, it switches back to the one it used before, after about 9 minutes. The device isn’t left without a connection because of one bad switch."}],"\n",["$","$L18",null,{"as":"h2","id":"how-this-differs-from-sgp02","children":"How this differs from SGP.02"}],"\n",["$","p",null,{"children":"With an SGP.02 (M2M) eSIM, 1oT’s platform sends the change to the eSIM straight away, and the device needs Bearer Independent Protocol (BIP) for it. SGP.32 eSIMs don’t need BIP or SMS. The steps you take in Terminal to download, enable or delete an eSIM profile are the same for both."}],"\n",["$","$L18",null,{"as":"h2","id":"related","children":"Related"}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":["$","$L17",null,{"href":"/esim/set-the-polling-interval-on-sgp32-esims","children":"Set the polling interval on SGP.32 eSIMs"}]}],"\n","$L19","\n","$L1a","\n","$L1b","\n"]}]]]}]]}],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$c"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"esim/how-sgp32-esims-work","s":["api","llms-full.txt","llms.mdx","llms.txt","og"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(docs)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"How SGP.32 eSIMs work – 1oT Terminal Docs"}],["$","meta","1",{"name":"description","content":"Why a change to an SGP.32 eSIM waits until the eSIM checks for it, and what happens if the new eSIM profile can’t connect."}],["$","link","2",{"rel":"canonical","href":"https://docs.1ot.com/esim/how-sgp32-esims-work"}],["$","meta","3",{"property":"og:title","content":"How SGP.32 eSIMs work"}],["$","meta","4",{"property":"og:description","content":"Why a change to an SGP.32 eSIM waits until the eSIM checks for it, and what happens if the new eSIM profile can’t connect."}],["$","meta","5",{"property":"og:url","content":"https://docs.1ot.com/esim/how-sgp32-esims-work"}],["$","meta","6",{"property":"og:image","content":"https://docs.1ot.com/og/docs/esim/how-sgp32-esims-work/image.png"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"How SGP.32 eSIMs work"}],["$","meta","9",{"name":"twitter:description","content":"Why a change to an SGP.32 eSIM waits until the eSIM checks for it, and what happens if the new eSIM profile can’t connect."}],["$","meta","10",{"name":"twitter:image","content":"https://docs.1ot.com/og/docs/esim/how-sgp32-esims-work/image.png"}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.1nf3dvyllhs0n.svg","sizes":"any","type":"image/svg+xml"}],["$","$L24","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@25","v":null,"s":"$c"}},"a":"$@26","u":"$@27","b":"N3Za9OrWztITLsrmg04pp"}
+28:I[97367,["$4","$5","$6","$7"],"OutletBoundary"]
+19:["$","li",null,{"children":["$","$L17",null,{"href":"/esim/device-requirements-for-sgp32-esims","children":"Device requirements for SGP.32 eSIMs"}]}]
+1a:["$","li",null,{"children":["$","$L17",null,{"href":"/esim/enable-an-esim-profile","children":"Enable an eSIM profile"}]}]
+1b:["$","li",null,{"children":["$","$L17",null,{"href":"/esim/how-esim-transactions-work","children":"How eSIM transactions work"}]}]
+1c:["$","script","script-0",{"src":"/_next/static/chunks/2-abclen1ozhv.js","async":true}]
+1d:["$","$L28",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]
+27:true
+c:300
+29:null
+c:C
+26:0
+a:"$undefined"
+25:"$undefined"
+1e:"$undefined"
