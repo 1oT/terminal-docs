@@ -42,6 +42,8 @@ You now see the status change to **Live** within 5 minutes. A Live SIM can conne
 
 You now see the network and country the SIM connected to.
 
+![A SIM's details page, with the Recent connection panel on the Connection tab highlighted](/images/get-started/set-up-your-first-sims-connection.webp)
+
 4. Open the **Usage inspection** tab, then **Network sessions**.
 
 You now see the SIM's first **Data session**. 

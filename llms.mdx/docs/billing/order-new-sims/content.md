@@ -1,47 +1,40 @@
 # Order new SIMs (/billing/order-new-sims)
 
-Order SIMs, eSIMs or eSIM profiles from Terminal. Your account manager confirms the details with you before 1oT ships the order, and the order fee is on your next invoice.
+Tell 1oT where you'll deploy and how many SIMs you need. Your account manager recommends a SIM solution and contacts you to confirm the order before 1oT ships it. To order more of the SIMs you already use, see [Re-order a previous shipment](/billing/re-order-a-previous-shipment).
 
 ## Before you start [#before-you-start]
 
 - You're a **Company administrator**, or an **Operator** with the **See pricing info & data packages** permission.
-- Your company has a shipping location with a contact person's phone number. If it doesn't, Terminal uses your company address and asks you to add the contact details.
 
-## Start the order [#start-the-order]
+## Open the order form [#open-the-order-form]
 
-1. Go to **Dashboard** or **Pricing**, and select **Order new SIMs**.
-2. Under **What kind of SIMs do you wish to order?**, choose one:
+1. On the **Dashboard**, select **Order new SIMs**. You find the same button on the **Data Packages** page.
+2. Terminal opens **Order SIMs**, with a list of your earlier orders. Select **Order SIMs for new deployment**.
+
+![The Order SIMs page with the Order SIMs for new deployment button ringed](/images/billing/order-new-sims-overview.webp)
+
+## Describe your deployment [#describe-your-deployment]
+
+![The Order SIMs for a new deployment page, with the deployment fields highlighted](/images/billing/order-new-sims-form.webp)
+
+1. In **Deployment countries**, select every country where the SIMs will be used.
+2. Optionally, in **Preferred SIM type**, choose one:
    - **UICC**: a standard SIM
-   - **eUICC**: an eSIM
-   - **SGP.22**: eSIM profiles, with nothing to ship
+   - **SGP.02 eUICC** or **SGP.32 eUICC**: an eSIM
+   - **SGP.22 profiles**: eSIM profiles, with nothing to ship
 
-## If you're adding SIMs to an existing deployment [#if-youre-adding-sims-to-an-existing-deployment]
+   Leave it empty if you want your account manager to recommend the SIM type.
+3. In **SIM quantity**, enter how many SIMs you need. Enter a multiple of 5. If you don't, Terminal rounds the number up. This rule doesn't apply to **SGP.22 profiles**.
+4. Optionally, add a **Purchase order reference**. 1oT shows it with your order.
+5. Optionally, in **Deployment notes**, tell 1oT about your devices, your use case or the SIMs you have in mind.
+6. Under **Delivery details**, choose a delivery location, or select **Add delivery location**. Terminal doesn't ask for one when you order **SGP.22 profiles**.
+7. Select **Submit request**.
 
-1. Select **Adding SIMs to an existing deployment**.
-2. In **Nr of SIMs**, enter how many you need. The number must be a multiple of 5. Terminal rounds it up if it isn't.
-3. In **Form factor of the SIMs**, choose the size.
-4. In **Select data package for SIMs**, choose the data package the new SIMs should use.
+## What happens next [#what-happens-next]
 
-## If it's a new region or country [#if-its-a-new-region-or-country]
+Terminal shows **Request submitted** and takes you back to the **Dashboard**. 1oT's Sales team gets your request. Your account manager then contacts you to recommend SIMs, agree the data package and confirm the order. You also get an email that confirms your request.
 
-1. Select **New deployment in a region/country my SIMs have not been before**.
-2. In **New region or country**, choose where the SIMs will be used.
-3. Enter **Nr of SIMs** and choose the **Form factor of the SIMs**.
-4. If you plan to use NB-IoT or Cat-M1, select **I'm interested in deploying with NB-IoT and/or Cat-M1**.
-
-Your account manager then agrees the data package with you.
-
-## Choose where to ship and submit [#choose-where-to-ship-and-submit]
-
-1. Under **Shipping details**, choose a location, or select **Add new location**.
-2. Optionally, write a note under **Add note to order**.
-3. Select **Continue & Review Order**.
-4. Check the order on **Final confirmation**. To change it, select **Edit SIM order details**.
-5. Select **Submit SIM order**.
-
-Terminal opens **Data packages**. Your account manager contacts you to confirm the details and the shipping cost. 1oT ships with DHL Express, which delivers within 2 or 3 working days.
-
-New SIMs arrive in Shipping status and cost nothing until their automatic billing date. See [Choose what happens on your automatic billing date](/sims/choose-what-happens-on-your-automatic-billing-date).
+You aren't charged until you confirm the order with your account manager. Your account manager also confirms the shipping cost with you. New SIMs arrive in Shipping status and cost nothing until their automatic billing date. See [Choose what happens on your automatic billing date](/sims/choose-what-happens-on-your-automatic-billing-date).
 
 ## Related [#related]
 

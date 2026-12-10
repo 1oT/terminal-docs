@@ -47,9 +47,9 @@
   - [Data package types](/data-packages/data-package-types): The data package types in Terminal, what each one charges for and when it suits your devices.
 - Billing
   - [Billing](/billing): Order SIMs, track your orders, pay invoices and add prepaid credit.
-  - [Order new SIMs](/billing/order-new-sims): Order more SIMs or eSIM profiles from 1oT Terminal for an existing or a new deployment.
+  - [Order new SIMs](/billing/order-new-sims): Ask 1oT for SIMs for a new deployment. Your account manager recommends the right SIMs and confirms the order with you.
   - [Track or cancel an order](/billing/track-or-cancel-an-order): See your SIM orders and their tracking numbers in Terminal, and what you can and can’t change once you’ve ordered.
-  - [Re-order a previous shipment](/billing/re-order-a-previous-shipment): Order the same SIMs again in a few clicks, with the SIM type, data package and shipping location of an earlier order.
+  - [Re-order a previous shipment](/billing/re-order-a-previous-shipment): Order more of the same SIMs as an earlier order. Terminal fills in the SIM type and form factor, and you pick the data package and quantity.
   - [Find and download an invoice](/billing/find-and-download-an-invoice): Find a 1oT invoice in Terminal and download it as a PDF or Excel file, one at a time or many together.
   - [Pay an invoice](/billing/pay-an-invoice): Pay a 1oT invoice by card from Terminal, or set up automatic card payments so you don’t have to.
   - [Switch to prepaid and add credit](/billing/switch-to-prepaid-and-add-credit): Pay for 1oT services in advance by switching your company to a prepaid account, then add credit by card or invoice.

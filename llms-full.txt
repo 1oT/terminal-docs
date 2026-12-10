@@ -1320,48 +1320,41 @@ SIM orders have their own invoices. They're under **Monthly invoices** with your
 
 # Order new SIMs (/billing/order-new-sims)
 
-Order SIMs, eSIMs or eSIM profiles from Terminal. Your account manager confirms the details with you before 1oT ships the order, and the order fee is on your next invoice.
+Tell 1oT where you'll deploy and how many SIMs you need. Your account manager recommends a SIM solution and contacts you to confirm the order before 1oT ships it. To order more of the SIMs you already use, see [Re-order a previous shipment](/billing/re-order-a-previous-shipment).
 
 ## Before you start [#before-you-start]
 
 - You're a **Company administrator**, or an **Operator** with the **See pricing info & data packages** permission.
-- Your company has a shipping location with a contact person's phone number. If it doesn't, Terminal uses your company address and asks you to add the contact details.
 
-## Start the order [#start-the-order]
+## Open the order form [#open-the-order-form]
 
-1. Go to **Dashboard** or **Pricing**, and select **Order new SIMs**.
-2. Under **What kind of SIMs do you wish to order?**, choose one:
+1. On the **Dashboard**, select **Order new SIMs**. You find the same button on the **Data Packages** page.
+2. Terminal opens **Order SIMs**, with a list of your earlier orders. Select **Order SIMs for new deployment**.
+
+![The Order SIMs page with the Order SIMs for new deployment button ringed](/images/billing/order-new-sims-overview.webp)
+
+## Describe your deployment [#describe-your-deployment]
+
+![The Order SIMs for a new deployment page, with the deployment fields highlighted](/images/billing/order-new-sims-form.webp)
+
+1. In **Deployment countries**, select every country where the SIMs will be used.
+2. Optionally, in **Preferred SIM type**, choose one:
    - **UICC**: a standard SIM
-   - **eUICC**: an eSIM
-   - **SGP.22**: eSIM profiles, with nothing to ship
+   - **SGP.02 eUICC** or **SGP.32 eUICC**: an eSIM
+   - **SGP.22 profiles**: eSIM profiles, with nothing to ship
 
-## If you're adding SIMs to an existing deployment [#if-youre-adding-sims-to-an-existing-deployment]
+   Leave it empty if you want your account manager to recommend the SIM type.
+3. In **SIM quantity**, enter how many SIMs you need. Enter a multiple of 5. If you don't, Terminal rounds the number up. This rule doesn't apply to **SGP.22 profiles**.
+4. Optionally, add a **Purchase order reference**. 1oT shows it with your order.
+5. Optionally, in **Deployment notes**, tell 1oT about your devices, your use case or the SIMs you have in mind.
+6. Under **Delivery details**, choose a delivery location, or select **Add delivery location**. Terminal doesn't ask for one when you order **SGP.22 profiles**.
+7. Select **Submit request**.
 
-1. Select **Adding SIMs to an existing deployment**.
-2. In **Nr of SIMs**, enter how many you need. The number must be a multiple of 5. Terminal rounds it up if it isn't.
-3. In **Form factor of the SIMs**, choose the size.
-4. In **Select data package for SIMs**, choose the data package the new SIMs should use.
+## What happens next [#what-happens-next]
 
-## If it's a new region or country [#if-its-a-new-region-or-country]
+Terminal shows **Request submitted** and takes you back to the **Dashboard**. 1oT's Sales team gets your request. Your account manager then contacts you to recommend SIMs, agree the data package and confirm the order. You also get an email that confirms your request.
 
-1. Select **New deployment in a region/country my SIMs have not been before**.
-2. In **New region or country**, choose where the SIMs will be used.
-3. Enter **Nr of SIMs** and choose the **Form factor of the SIMs**.
-4. If you plan to use NB-IoT or Cat-M1, select **I'm interested in deploying with NB-IoT and/or Cat-M1**.
-
-Your account manager then agrees the data package with you.
-
-## Choose where to ship and submit [#choose-where-to-ship-and-submit]
-
-1. Under **Shipping details**, choose a location, or select **Add new location**.
-2. Optionally, write a note under **Add note to order**.
-3. Select **Continue & Review Order**.
-4. Check the order on **Final confirmation**. To change it, select **Edit SIM order details**.
-5. Select **Submit SIM order**.
-
-Terminal opens **Data packages**. Your account manager contacts you to confirm the details and the shipping cost. 1oT ships with DHL Express, which delivers within 2 or 3 working days.
-
-New SIMs arrive in Shipping status and cost nothing until their automatic billing date. See [Choose what happens on your automatic billing date](/sims/choose-what-happens-on-your-automatic-billing-date).
+You aren't charged until you confirm the order with your account manager. Your account manager also confirms the shipping cost with you. New SIMs arrive in Shipping status and cost nothing until their automatic billing date. See [Choose what happens on your automatic billing date](/sims/choose-what-happens-on-your-automatic-billing-date).
 
 ## Related [#related]
 
@@ -1425,24 +1418,47 @@ The invoice status changes to **Paid** after the payment goes through.
 
 # Re-order a previous shipment (/billing/re-order-a-previous-shipment)
 
-Order the same SIMs as an earlier order without filling in the order form again. Terminal copies the earlier order's details, and you check them before you submit.
+Order more of the SIMs you already use. Terminal copies the product, SIM type and form factor from an earlier order. You choose the data package and how many SIMs you need.
 
 ## Before you start [#before-you-start]
 
-- You're a **Company administrator**, or an **Operator** with the **See pricing info & data packages** permission. 
+- You're a **Company administrator**, or an **Operator** with the **See pricing info & data packages** permission.
 
-## Re-order [#re-order]
+## Reorder [#reorder]
+
+1. On the **Dashboard**, select **Order new SIMs**. Terminal opens **Order SIMs**, with a list of your earlier orders.
+
+   ![The Order SIMs page, with the table of earlier orders highlighted](/images/billing/re-order-a-previous-shipment-orders.webp)
+
+2. In the row of the order you want to repeat, select **Reorder**.
+
+   ![The Order SIMs page with the Reorder link in the first order's row ringed](/images/billing/re-order-a-previous-shipment-link.webp)
+
+3. Terminal opens **Reorder SIMs**. Under **SIM details**, check the **Product**, **SIM type** and **Form factor**. You can't change them here.
+4. In **Data package**, choose the data package for the new SIMs.
+5. In **SIM quantity**, enter how many SIMs you need. Enter a multiple of 5. If you don't, Terminal rounds the number up. This rule doesn't apply to SGP.22 profiles.
+6. Optionally, add a **Purchase order reference**.
+7. Under **Delivery details**, check the delivery location. Terminal selects the one from the earlier order. To use another, choose it or select **Add delivery location**.
+8. Select **Submit order**.
+
+Terminal shows **Order submitted** and takes you back to the **Dashboard**. Your account manager then contacts you to confirm the order, as for any new order.
+
+## If you start from the Orders tab [#if-you-start-from-the-orders-tab]
 
 1. Go to **Pricing** > **Invoices** and open the **Orders** tab.
-2. Find the order by its **Order ID** or **Shipping date**.
-3. In the order's row, select the **⋯** button, then **Re-order**.
-4. Terminal opens **Final confirmation** with the earlier order's SIM type, data package, shipping location and note. Check them.
-5. To change anything, for example the number of SIMs, select **Edit SIM order details**.
-6. Select **Submit SIM order**.
 
-Your account manager then contacts you to confirm the order, as for any new order. See [Order new SIMs](/billing/order-new-sims).
+   ![The Invoices page in Pricing, on the Orders tab, with the orders table highlighted](/images/billing/re-order-a-previous-shipment-invoices.webp)
+
+2. Find the order by its **Order ID** or **Shipping date**.
+3. In the order's row, select the **⋯** button, then **Re-order**. You can also open the order and select **Re-order** there.
 
 ![The Orders tab with a row's ⋯ menu open, showing Download Excel and Re-order, which is ringed](/images/billing/re-order-a-previous-shipment-menu.webp)
+
+Terminal opens **Reorder SIMs**. Continue from step 3 above.
+
+## If you need a different SIM type or form factor [#if-you-need-a-different-sim-type-or-form-factor]
+
+Reorder keeps the SIM type and form factor of the earlier order. For anything else, send a request with [Order new SIMs](/billing/order-new-sims), and describe what you need in **Deployment notes**.
 
 ## If you need the list of SIMs in an earlier order [#if-you-need-the-list-of-sims-in-an-earlier-order]
 
@@ -2387,6 +2403,8 @@ You now see the status change to **Live** within 5 minutes. A Live SIM can conne
 
 You now see the network and country the SIM connected to.
 
+![A SIM's details page, with the Recent connection panel on the Connection tab highlighted](/images/get-started/set-up-your-first-sims-connection.webp)
+
 4. Open the **Usage inspection** tab, then **Network sessions**.
 
 You now see the SIM's first **Data session**. 
@@ -3174,6 +3192,8 @@ Some telecoms don't share SMS content. See [Find out why SMS content is missing]
 
 Find a SIM by its ICCID, name or another number, or filter the SIMs list to the ones you need.
 
+![The SIMs page in Terminal, with the search box, Add filter and the other buttons above the SIM table highlighted](/images/sims/find-and-filter-sims-overview.webp)
+
 ## Find one SIM [#find-one-sim]
 
 1. Go to **SIMs**.
@@ -3689,6 +3709,8 @@ For a SIM that isn't an eSIM, the tab is called **Data package** and shows only 
 # SIM statuses (/sims/sim-statuses)
 
 Every SIM in 1oT Terminal has one status. You see it in the **SIM status** column on the SIMs page and under **SIM status** at the top of each SIM's details page.
+
+![A SIM's details page in Terminal, with the SIM status at the top highlighted](/images/sims/sim-statuses-details.webp)
 
 ## Statuses [#statuses]
 

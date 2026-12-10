@@ -2,6 +2,8 @@
 
 Find a SIM by its ICCID, name or another number, or filter the SIMs list to the ones you need.
 
+![The SIMs page in Terminal, with the search box, Add filter and the other buttons above the SIM table highlighted](/images/sims/find-and-filter-sims-overview.webp)
+
 ## Find one SIM [#find-one-sim]
 
 1. Go to **SIMs**.

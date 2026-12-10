@@ -2,6 +2,8 @@
 
 Every SIM in 1oT Terminal has one status. You see it in the **SIM status** column on the SIMs page and under **SIM status** at the top of each SIM's details page.
 
+![A SIM's details page in Terminal, with the SIM status at the top highlighted](/images/sims/sim-statuses-details.webp)
+
 ## Statuses [#statuses]
 
 Listed in lifecycle order.
