@@ -19,7 +19,11 @@ These are situations 1oT support sees often:
 - **A long session shows nothing until it ends.** A device that keeps one data session open for hours shows that session only once it closes. Until then, its usage is missing from the totals. For some telecoms, the **Session log** on the SIM's page also shows a session that's still running. 
 - **A SIM goes over its data limit.** Terminal puts a SIM Offline when the reported usage crosses the limit. If the usage arrives late, the SIM can use more than the limit before Terminal stops it.
 
-A screen that loaded earlier, or that refreshes less often, can show less than one that loaded later.
+## When Dashboard charts refresh [#when-dashboard-charts-refresh]
+
+Terminal refreshes Dashboard charts every six hours. This includes **Total SIM inventory**, which shows how many SIMs are **Live** or in other statuses, and **Total consumption**.
+
+Open **SIMs** to see current statuses and the latest usage Terminal has received from your telecom. For example, a SIM can already show as **Live** on **SIMs** before the Dashboard includes it in the Live count.
 
 ## The screens cover different periods [#the-screens-cover-different-periods]
 
